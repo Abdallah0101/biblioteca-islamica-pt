@@ -33,6 +33,10 @@ export function categoryName(slug: string) {
   return getCategory(slug)?.shortName ?? slug;
 }
 
+export function categoryNameAr(slug: string) {
+  return getCategory(slug)?.nameAr ?? slug;
+}
+
 export function booksInCategory(slug: string) {
   return books.filter((book) => book.category === slug);
 }

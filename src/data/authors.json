@@ -1,297 +1,794 @@
 [
   {
-    "slug": "abdel-aziez-bin-abdel-allah-bin-baz",
-    "name": "Abdel Aziez bin Abdel Allah bin Baz",
+    "slug": "abdul-aziz-bin-abdullah-bin-baz",
+    "name": "Abdul Aziz bin Abdullah bin Baz",
+    "nameAr": "عبد العزيز بن عبد الله بن باز",
     "bookIds": [
       "muslim-library-15836"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": true
   },
   {
-    "slug": "abdullah-al-mussleh-salah-assaui",
-    "name": "Abdullah Al Mussleh, Salah Assaui",
+    "slug": "abdullah-al-mussleh-e-salah-assawi",
+    "name": "Abdullah Al-Mussleh e Salah Assawi",
+    "nameAr": "عبد الله المصلح وصلاح الصاوي",
     "bookIds": [
       "muslim-library-15887"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "abdullah-bin-abdulaziz-al-mussleh",
+    "name": "Abdullah bin Abdulaziz Al-Mussleh",
+    "nameAr": "عبد الله بن عبد العزيز المصلح",
+    "bookIds": [
+      "muslim-library-2520"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
   },
   {
     "slug": "abdullah-bin-hadi-al-qahtani",
     "name": "Abdullah Bin Hadi Al-Qahtani",
+    "nameAr": "عبد الله بن هادي القحطاني",
     "bookIds": [
       "muslim-library-35422",
       "muslim-library-35414"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": true
   },
   {
-    "slug": "abdur-rahman-al-bacha",
-    "name": "Abdur Rahman al Bacha",
+    "slug": "abdullah-bin-muhammad-al-mu-taz",
+    "name": "Abdullah Bin Muhammad Al-Mu’taz",
+    "nameAr": "عبد الله بن محمد المعتز",
     "bookIds": [
-      "muslim-library-15803"
+      "muslim-library-2517"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": true
   },
   {
-    "slug": "abu-karim-el-marakshy",
-    "name": "Abu Karim El-Marakshy",
+    "slug": "abdullah-ibn-abdurrahman-al-jibrin",
+    "name": "Abdullah ibn Abdurrahman Al-Jibrin",
+    "nameAr": "عبد الله بن عبد الرحمن الجبرين",
     "bookIds": [
-      "muslim-library-27248"
+      "muslim-library-15841"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": true
   },
   {
-    "slug": "ali-attantawy",
-    "name": "Ali Attantawy",
+    "slug": "abdur-rahman-ibn-nasir-al-sa-di",
+    "name": "Abdur Rahman ibn Nasir Al-Sa’di",
+    "nameAr": "عبد الرحمن بن ناصر السعدي",
     "bookIds": [
-      "muslim-library-15806"
+      "muslim-library-2529"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": true
   },
   {
-    "slug": "ameen-aldeen-muhammad-ibrahim",
-    "name": "Ameen Aldeen Muhammad Ibrahim",
+    "slug": "abdurrahman-bin-abdul-karim-al-sheha",
+    "name": "Abdurrahman bin Abdul Karim Al-Sheha",
+    "nameAr": "عبد الرحمن بن عبد الكريم الشيخة",
     "bookIds": [
-      "muslim-library-5472"
+      "muslim-library-2446"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": true
   },
   {
-    "slug": "atumane-juma-braimo",
-    "name": "Atumane Juma Braimo",
+    "slug": "complexo-de-impressao-do-alcorao-do-rei-fahd",
+    "name": "Complexo de Impressão do Alcorão do Rei Fahd",
+    "nameAr": "مجمع الملك فهد لطباعة المصحف الشريف",
     "bookIds": [
-      "muslim-library-15844"
+      "muslim-library-2531",
+      "muslim-library-4138"
     ],
     "roles": [
       "author"
-    ]
-  },
-  {
-    "slug": "bilal-philips",
-    "name": "Bilal Philips",
-    "bookIds": [
-      "muslim-library-2447",
-      "muslim-library-15827",
-      "muslim-library-15797"
     ],
-    "roles": [
-      "author"
-    ]
+    "saudi": true
   },
   {
-    "slug": "dr-abd-ar-rahman-bin-abd-al-karim-ash-sheha",
-    "name": "Dr. Abd Ar-Rahman bin Abd Al-Karim Ash-Sheha",
+    "slug": "dr-abdurrahman-bin-abdul-karim-al-sheha",
+    "name": "Dr. Abdurrahman bin Abdul Karim Al-Sheha",
+    "nameAr": "الدكتور عبد الرحمن بن عبد الكريم الشيخة",
     "bookIds": [
+      "muslim-library-4440",
       "muslim-library-24931"
     ],
     "roles": [
       "author"
-    ]
-  },
-  {
-    "slug": "e-da-wah-committee-edc",
-    "name": "E-Da`wah Committee (EDC)",
-    "bookIds": [
-      "muslim-library-4955"
     ],
-    "roles": [
-      "author"
-    ]
+    "saudi": true
   },
   {
-    "slug": "fadia-abdul-rahman",
-    "name": "Fádia Abdul rahman",
-    "bookIds": [
-      "muslim-library-4437"
-    ],
-    "roles": [
-      "author"
-    ]
-  },
-  {
-    "slug": "faten-sabri",
-    "name": "Faten Sabri",
-    "bookIds": [
-      "muslim-library-39310"
-    ],
-    "roles": [
-      "author"
-    ]
-  },
-  {
-    "slug": "hakam-a-zummo-al-aqily",
-    "name": "Hakam A. Zummo Al-Aqily",
-    "bookIds": [
-      "muslim-library-15890"
-    ],
-    "roles": [
-      "author"
-    ]
-  },
-  {
-    "slug": "i-a-ibrahim",
-    "name": "I.A. Ibrahim",
-    "bookIds": [
-      "muslim-library-5919"
-    ],
-    "roles": [
-      "author"
-    ]
-  },
-  {
-    "slug": "jamaal-zarabozo",
-    "name": "Jamaal Zarabozo",
-    "bookIds": [
-      "muslim-library-4441"
-    ],
-    "roles": [
-      "author"
-    ]
-  },
-  {
-    "slug": "laurence-b-brown-md",
-    "name": "Laurence B. Brown MD",
-    "bookIds": [
-      "muslim-library-15849"
-    ],
-    "roles": [
-      "author"
-    ]
-  },
-  {
-    "slug": "leticia-de-paula-gouvea",
-    "name": "Letícia de Paula Gouvêa",
+    "slug": "dr-ahmad-bin-uthman-al-maziad",
+    "name": "Dr. Ahmad Bin Uthman Al-Maziad",
+    "nameAr": "الدكتور أحمد بن عثمان المزيد",
     "bookIds": [
       "muslim-library-4439"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": true
   },
   {
-    "slug": "m-yiossuf-m-adamdy",
-    "name": "M. Yiossuf M. Adamdy",
+    "slug": "grupo-de-estudiosos",
+    "name": "Grupo de estudiosos",
+    "nameAr": "مجموعة من العلماء",
     "bookIds": [
-      "muslim-library-15791"
+      "muslim-library-2845"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": true
   },
   {
-    "slug": "muhammad-bin-jamil-zino",
-    "name": "Muhammad bin Jamil Zino",
+    "slug": "grupo-de-estudiosos-do-ministerio-dos-assuntos-islamicos-da-arabia-saudita",
+    "name": "Grupo de estudiosos do Ministério dos Assuntos Islâmicos da Arábia Saudita",
+    "nameAr": "مجموعة من العلماء بوزارة الشؤون الإسلامية بالمملكة العربية السعودية",
     "bookIds": [
-      "muslim-library-15800"
+      "muslim-library-4437"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": true
   },
   {
-    "slug": "muhammad-ibn-saleh-al-othaimeen",
-    "name": "Muhammad ibn Saleh al-Othaimeen",
+    "slug": "muhammad-abdullah-salih-al-suhaim",
+    "name": "Muhammad Abdullah Salih Al-Suhaim",
+    "nameAr": "محمد عبد الله صالح السهيم",
     "bookIds": [
-      "muslim-library-15794"
+      "muslim-library-46485"
     ],
     "roles": [
       "author"
-    ]
-  },
-  {
-    "slug": "muhammad-nashiruddin-al-albani",
-    "name": "Muhammad Nashiruddin Al-Albani",
-    "bookIds": [
-      "muslim-library-27251"
     ],
-    "roles": [
-      "author"
-    ]
+    "saudi": true
   },
   {
-    "slug": "muhammed-bin-abdul-wahab",
-    "name": "Muhammed Bin Abdul Wahab",
+    "slug": "muhammad-ibn-abdul-wahhab",
+    "name": "Muhammad ibn Abdul Wahhab",
+    "nameAr": "محمد بن عبد الوهاب",
     "bookIds": [
       "muslim-library-15788"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "muhammad-ibn-jamil-zinu",
+    "name": "Muhammad ibn Jamil Zinu",
+    "nameAr": "محمد بن جميل زينو",
+    "bookIds": [
+      "muslim-library-2515",
+      "muslim-library-15800"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "muhammad-ibn-saleh-al-uthaimin",
+    "name": "Muhammad ibn Saleh Al-Uthaimin",
+    "nameAr": "محمد بن صالح العثيمين",
+    "bookIds": [
+      "muslim-library-15794"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "reitoria-de-pesquisa-cientifica-da-universidade-islamica-de-medina",
+    "name": "Reitoria de Pesquisa Científica da Universidade Islâmica de Medina",
+    "nameAr": "عمادة البحث العلمي بالجامعة الإسلامية بالمدينة المنورة",
+    "bookIds": [
+      "muslim-library-722"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "sa-id-ibn-ali-ibn-wahf-al-qahtani",
+    "name": "Sa’id ibn Ali ibn Wahf Al-Qahtani",
+    "nameAr": "سعيد بن علي بن وهف القحطاني",
+    "bookIds": [
+      "muslim-library-4442"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "salih-ibn-abdulaziz-al-sheikh",
+    "name": "Salih ibn Abdulaziz Al-Sheikh",
+    "nameAr": "صالح بن عبد العزيز آل الشيخ",
+    "bookIds": [
+      "muslim-library-15838"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "abdur-rahman-raafat-al-basha",
+    "name": "Abdur Rahman Raafat Al-Basha",
+    "nameAr": "عبد الرحمن رأفت الباشا",
+    "bookIds": [
+      "muslim-library-15803"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "abu-ameenah-bilal-philips",
+    "name": "Abu Ameenah Bilal Philips",
+    "nameAr": "أبو أمينة بلال فيلبس",
+    "bookIds": [
+      "muslim-library-2447"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "abu-karim-al-marakshy",
+    "name": "Abu Karim Al-Marakshy",
+    "nameAr": "أبو كريم المراكشي",
+    "bookIds": [
+      "muslim-library-2445",
+      "muslim-library-27248"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "abu-zakaria-yahya-ibn-sharaf-al-nawawi",
+    "name": "Abu Zakaria Yahya ibn Sharaf al-Nawawi",
+    "nameAr": "أبو زكريا يحيى بن شرف النووي",
+    "bookIds": [
+      "muslim-library-2518"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "aisha-stacey",
+    "name": "Aisha Stacey",
+    "nameAr": "عائشة ستايسي",
+    "bookIds": [
+      "muslim-library-15878",
+      "muslim-library-15855",
+      "muslim-library-15865"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "ali-al-tamimi",
+    "name": "Ali Al-Tamimi",
+    "nameAr": "علي التميمي",
+    "bookIds": [
+      "muslim-library-15858"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "ali-al-tantawi",
+    "name": "Ali Al-Tantawi",
+    "nameAr": "علي الطنطاوي",
+    "bookIds": [
+      "muslim-library-15806"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "atumane-juma-braimo",
+    "name": "Atumane Juma Braimo",
+    "nameAr": "عثمان جمعة إبراهيم",
+    "bookIds": [
+      "muslim-library-15844"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "bilal-philips",
+    "name": "Bilal Philips",
+    "nameAr": "بلال فيلبس",
+    "bookIds": [
+      "muslim-library-15827",
+      "muslim-library-15797"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "e-da-wah-committee-edc",
+    "name": "E-Da’wah Committee (EDC)",
+    "nameAr": "لجنة الدعوة الإلكترونية",
+    "bookIds": [
+      "muslim-library-4955"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "equipe-islam-em-linha",
+    "name": "Equipe Islam em Linha",
+    "nameAr": "فريق موقع إسلام إم لينها",
+    "bookIds": [
+      "muslim-library-2525"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "equipe-islamic-message",
+    "name": "Equipe Islamic Message",
+    "nameAr": "فريق الرسالة الإسلامية",
+    "bookIds": [
+      "muslim-library-27479"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "equipe-islamreligion-com",
+    "name": "Equipe IslamReligion.com",
+    "nameAr": "فريق موقع دين الإسلام",
+    "bookIds": [
+      "muslim-library-15830",
+      "muslim-library-15881",
+      "muslim-library-15861"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "equipe-islamreligion-com-iiie-net",
+    "name": "Equipe IslamReligion.com / iiie.net",
+    "nameAr": "فريق موقع دين الإسلام",
+    "bookIds": [
+      "muslim-library-2444",
+      "muslim-library-15833"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "equipe-the-islamic-bulletin",
+    "name": "Equipe The Islamic Bulletin",
+    "nameAr": "فريق ذا إسلاميك بوليتن",
+    "bookIds": [
+      "muslim-library-2521"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "fahd-salem-bahammam",
+    "name": "Fahd Salem Bahammam",
+    "nameAr": "فهد سالم بهمام",
+    "bookIds": [
+      "muslim-library-41459"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "faten-sabri",
+    "name": "Faten Sabri",
+    "nameAr": "فاتن صبري",
+    "bookIds": [
+      "muslim-library-39310"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "gary-miller-abdul-ahad-omar",
+    "name": "Gary Miller (Abdul-Ahad Omar)",
+    "nameAr": "غاري ميلر (عبد الأحد عمر)",
+    "bookIds": [
+      "muslim-library-15884"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "gazi-ibn-ali-sultan-dagistani",
+    "name": "Gazi ibn Ali Sultan Dagistani",
+    "nameAr": "غازي بن علي سلطان داغستاني",
+    "bookIds": [
+      "muslim-library-723"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "hakam-ibn-adil-zummo-al-aqily",
+    "name": "Hakam ibn Adil Zummo Al-Aqily",
+    "nameAr": "حكم بن عادل زمو العقيلي",
+    "bookIds": [
+      "muslim-library-15890"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "hammudah-abdalati",
+    "name": "Hammudah Abdalati",
+    "nameAr": "حمودة عبد العاطي",
+    "bookIds": [
+      "muslim-library-2526"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "i-a-ibrahim",
+    "name": "I. A. Ibrahim",
+    "nameAr": "إي. إيه. إبراهيم",
+    "bookIds": [
+      "muslim-library-2530",
+      "muslim-library-5919"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "imam-abu-zakaria-yahya-ibn-sharaf-al-nawawi",
+    "name": "Imam Abu Zakaria Yahya ibn Sharaf al-Nawawi",
+    "nameAr": "الإمام أبو زكريا يحيى بن شرف النووي",
+    "bookIds": [
+      "muslim-library-2519"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "jamaal-zarabozo",
+    "name": "Jamaal Zarabozo",
+    "nameAr": "جمال زارابوزو",
+    "bookIds": [
+      "muslim-library-4441"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "jeremy-boulter",
+    "name": "Jeremy Boulter",
+    "nameAr": "جيريمي بولتر",
+    "bookIds": [
+      "muslim-library-4438"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "khaalid-al-husaynaan",
+    "name": "Khaalid Al-Husaynaan",
+    "nameAr": "خالد الحصينان",
+    "bookIds": [
+      "muslim-library-2442"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "khurram-murad",
+    "name": "Khurram Murad",
+    "nameAr": "خرم مراد",
+    "bookIds": [
+      "muslim-library-2527"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "laura-aishah-andres-rossi-gougeon",
+    "name": "Laura (Aishah) Andrés Rossi Gougeon",
+    "nameAr": "لورا (عائشة) أندريس روسي غوغيون",
+    "bookIds": [
+      "muslim-library-4445"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "laurence-b-brown-md",
+    "name": "Laurence B. Brown, MD",
+    "nameAr": "لورانس بي. براون",
+    "bookIds": [
+      "muslim-library-15849"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "m-a-c-cave",
+    "name": "M. A. C. Cave",
+    "nameAr": "إم. إيه. سي. كيف",
+    "bookIds": [
+      "muslim-library-2441"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "m-abdulsalam",
+    "name": "M. Abdulsalam",
+    "nameAr": "إم. عبد السلام",
+    "bookIds": [
+      "muslim-library-2522"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "muhammad-al-shahri",
+    "name": "Muhammad Al-Shahri",
+    "nameAr": "محمد الشهري",
+    "bookIds": [
+      "muslim-library-46378"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "muhammad-ata-al-raheem",
+    "name": "Muhammad Ata Al-Raheem",
+    "nameAr": "محمد عطاء الرحيم",
+    "bookIds": [
+      "muslim-library-2523",
+      "muslim-library-2524"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "muhammad-nasiruddin-al-albani",
+    "name": "Muhammad Nasiruddin Al-Albani",
+    "nameAr": "محمد ناصر الدين الألباني",
+    "bookIds": [
+      "muslim-library-27251"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "muhammad-yahia-al-tum",
+    "name": "Muhammad Yahia Al-Tum",
+    "nameAr": "محمد بن يحيى التوم",
+    "bookIds": [
+      "muslim-library-2528"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
   },
   {
     "slug": "naji-ibrahim-arfaj",
     "name": "Naji Ibrahim Arfaj",
+    "nameAr": "ناجي بن إبراهيم أرفاج",
     "bookIds": [
+      "muslim-library-2443",
       "muslim-library-24936",
       "muslim-library-27254",
       "muslim-library-15852"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": false
   },
   {
-    "slug": "ninevah-barreiros",
-    "name": "Ninevah Barreiros",
+    "slug": "pete-seda",
+    "name": "Pete Seda",
+    "nameAr": "بيت سيدا",
     "bookIds": [
-      "muslim-library-4440"
+      "muslim-library-15791"
     ],
     "roles": [
       "author"
-    ]
-  },
-  {
-    "slug": "saalih-bin-abdulaziz-aal-ish-sheikh",
-    "name": "Saalih Bin Abdulaziz Aal-ish-Sheikh",
-    "bookIds": [
-      "muslim-library-15838"
     ],
-    "roles": [
-      "author"
-    ]
+    "saudi": false
   },
   {
     "slug": "shabir-ally",
     "name": "Shabir Ally",
+    "nameAr": "شبير علي",
     "bookIds": [
       "muslim-library-24926"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "sheikh-aminuddin-muhammad-ibrahim",
+    "name": "Sheikh Aminuddin Muhammad Ibrahim",
+    "nameAr": "الشيخ أمين الدين محمد إبراهيم",
+    "bookIds": [
+      "muslim-library-5472"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "sheikh-khaled-taky-eldin",
+    "name": "Sheikh Khaled Taky Eldin",
+    "nameAr": "الشيخ خالد تقي الدين",
+    "bookIds": [
+      "muslim-library-4450",
+      "muslim-library-4444",
+      "muslim-library-4451",
+      "muslim-library-4443",
+      "muslim-library-4452",
+      "muslim-library-4448",
+      "muslim-library-4446",
+      "muslim-library-4449",
+      "muslim-library-4447"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "sheikh-taleb-hussein-al-khazraji",
+    "name": "Sheikh Taleb Hussein Al-Khazraji",
+    "nameAr": "الشيخ طالب حسين الخزرجي",
+    "bookIds": [
+      "muslim-library-2516"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "simon-alfredo-caraballo",
+    "name": "Simon Alfredo Caraballo",
+    "nameAr": "سيمون ألفريدو كارابالو",
+    "bookIds": [
+      "muslim-library-46657"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
   },
   {
     "slug": "tarek-youssef-fawaz",
     "name": "Tarek Youssef Fawaz",
+    "nameAr": "طارق يوسف فواز",
     "bookIds": [
       "muslim-library-25550"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": false
   },
   {
-    "slug": "www-islamic-message-net",
-    "name": "www.islamic-message.net",
+    "slug": "zakaria-osman-abbas",
+    "name": "Zakaria Osman Abbas",
+    "nameAr": "زكريا عثمان عباس",
     "bookIds": [
-      "muslim-library-27479"
+      "muslim-library-15822"
     ],
     "roles": [
       "author"
-    ]
+    ],
+    "saudi": false
   }
 ]

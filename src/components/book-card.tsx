@@ -1,7 +1,7 @@
 import { Link } from "@/components/static-link";
 import { BookOpen, Download, ExternalLink, UserRound } from "lucide-react";
 import type { Book } from "@/lib/types";
-import { bookTypes, categoryName } from "@/lib/catalog";
+import { bookTypes, categoryName, categoryNameAr } from "@/lib/catalog";
 import { BookCover } from "@/components/book-cover";
 
 export function BookCard({ book, layout = "grid", priority = false }: { book: Book; layout?: "grid" | "list"; priority?: boolean }) {
@@ -11,10 +11,11 @@ export function BookCard({ book, layout = "grid", priority = false }: { book: Bo
       <article className="flex gap-5 rounded-2xl border border-slate-200/90 bg-white p-4 shadow-[0_3px_16px_rgba(16,27,76,0.04)] transition hover:border-institutional/30 hover:shadow-lg sm:gap-6 sm:p-5">
         <Link href={`/livros/${book.slug}/`} className="block w-24 shrink-0 self-start sm:w-32"><BookCover book={book} priority={priority} /></Link>
         <div className="flex min-w-0 flex-1 flex-col py-1">
-          <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-institutional"><span>{categoryName(book.category)}</span><span className="text-slate-300">•</span><span className="text-slate-400">{bookTypes[book.type]}</span></div>
+          <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-institutional"><span>{categoryName(book.category)}</span><span lang="ar" dir="rtl" className="arabic text-sm">{categoryNameAr(book.category)}</span><span className="text-slate-300">•</span><span className="text-slate-400">{bookTypes[book.type]}</span></div>
           <h3 className="mt-2 text-lg font-extrabold leading-snug tracking-[-0.02em] text-navy sm:text-xl"><Link href={`/livros/${book.slug}/`} className="hover:text-institutional">{book.title}</Link></h3>
-          {book.originalTitle && <p lang="ar" dir="rtl" className="arabic mt-1 text-left text-lg text-slate-500">{book.originalTitle}</p>}
-          {book.author && <p className="mt-2 flex items-center gap-1.5 text-sm text-slate-500"><UserRound size={15} />{book.author}</p>}
+          <p lang="ar" dir="rtl" className="arabic mt-1 text-left text-xl font-bold text-institutional">{book.titleAr}</p>
+          <p className="mt-2 flex items-center gap-1.5 text-sm text-slate-600"><UserRound size={15} />{book.author}</p>
+          <p lang="ar" dir="rtl" className="arabic mt-1 text-left text-base text-slate-500">{book.authorAr}</p>
           <div className="mt-auto flex flex-wrap gap-2 pt-4"><BookActions book={book} canDownload={Boolean(canDownload)} /></div>
         </div>
       </article>
@@ -22,14 +23,14 @@ export function BookCard({ book, layout = "grid", priority = false }: { book: Bo
   }
   return (
     <article className="book-card group">
-      <Link href={`/livros/${book.slug}/`} className="book-cover-link" aria-label={`Ver detalhes de ${book.title}`}>
-        <BookCover book={book} priority={priority} />
-      </Link>
+      <Link href={`/livros/${book.slug}/`} className="book-cover-link" aria-label={`Ver detalhes de ${book.title}`}><BookCover book={book} priority={priority} /></Link>
       <div className="flex min-w-0 flex-1 flex-col pt-4">
-        <p className="text-[10px] font-extrabold uppercase tracking-[0.12em] text-institutional">{categoryName(book.category)}</p>
-        <h3 className="mt-1.5 line-clamp-3 min-h-[3.75rem] text-[15px] font-extrabold leading-5 tracking-[-0.015em] text-navy"><Link href={`/livros/${book.slug}/`} className="hover:text-institutional">{book.title}</Link></h3>
-        <p className="mt-1.5 line-clamp-1 min-h-5 text-xs text-slate-500">{book.author || "Autor não informado"}</p>
-        <div className="mt-3 flex gap-1.5"><BookActions book={book} canDownload={Boolean(canDownload)} compact /></div>
+        <div className="flex items-center justify-between gap-2 text-institutional"><p className="text-[10px] font-extrabold uppercase tracking-[0.12em]">{categoryName(book.category)}</p><p lang="ar" dir="rtl" className="arabic text-sm font-bold">{categoryNameAr(book.category)}</p></div>
+        <h3 className="mt-1.5 line-clamp-3 text-[15px] font-extrabold leading-5 tracking-[-0.015em] text-navy"><Link href={`/livros/${book.slug}/`} className="hover:text-institutional">{book.title}</Link></h3>
+        <p lang="ar" dir="rtl" className="arabic mt-2 line-clamp-2 min-h-[2.8rem] text-left text-[18px] font-bold leading-[1.45] text-institutional">{book.titleAr}</p>
+        <p className="mt-2 line-clamp-2 text-xs leading-5 text-slate-600">{book.author}</p>
+        <p lang="ar" dir="rtl" className="arabic mt-1 line-clamp-1 text-left text-sm leading-6 text-slate-500">{book.authorAr}</p>
+        <div className="mt-auto flex gap-1.5 pt-3"><BookActions book={book} canDownload={Boolean(canDownload)} compact /></div>
       </div>
     </article>
   );

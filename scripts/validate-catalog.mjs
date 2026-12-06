@@ -11,14 +11,18 @@ const slugs = new Set();
 if (!Array.isArray(books) || books.length === 0) errors.push("O catálogo está vazio.");
 for (const book of books) {
   if (!book.id || !book.slug || !book.title || !book.sourceUrl) errors.push(`Campos obrigatórios ausentes: ${book.id || book.title}`);
+  if (!book.titleAr) errors.push(`Título árabe ausente: ${book.title}`);
+  if (!book.author || !book.authorAr) errors.push(`Autor/equipe ou nome árabe ausente: ${book.title}`);
+  if (book.reviewStatus !== "reviewed") errors.push(`Revisão bibliográfica pendente: ${book.title}`);
   if (ids.has(book.id)) errors.push(`ID duplicado: ${book.id}`);
   if (slugs.has(book.slug)) errors.push(`Slug duplicado: ${book.slug}`);
   ids.add(book.id);
   slugs.add(book.slug);
   if (!categorySlugs.has(book.category)) errors.push(`Categoria inválida em ${book.title}: ${book.category}`);
-  for (const field of ["sourceUrl", "coverUrl", "pdfUrl", "readUrl", "downloadUrl"]) {
+  for (const field of ["sourceUrl", "pdfUrl", "readUrl", "downloadUrl"]) {
     if (book[field] && !/^https:\/\//.test(book[field])) errors.push(`URL inválida em ${book.title}: ${field}`);
   }
+  if (book.coverUrl && !/^https:\/\//.test(book.coverUrl) && !/^\/covers\/[a-z0-9-]+\.webp$/.test(book.coverUrl)) errors.push(`Capa inválida em ${book.title}`);
   if (book.linkStatus === "broken" && book.downloadAllowed) errors.push(`Download quebrado continua habilitado: ${book.title}`);
 }
 

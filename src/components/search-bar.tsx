@@ -9,8 +9,9 @@ import { books, categoryName, normalizeText } from "@/lib/catalog";
 const documents = books.map((book) => ({
   book,
   title: normalizeText(book.title),
-  originalTitle: normalizeText(book.originalTitle ?? ""),
+  originalTitle: normalizeText(book.titleAr ?? book.originalTitle ?? ""),
   author: normalizeText(book.author ?? ""),
+  authorAr: normalizeText(book.authorAr ?? ""),
   translator: normalizeText(book.translator ?? ""),
   category: normalizeText(`${categoryName(book.category)} ${book.category}`),
   subjects: normalizeText([...book.subcategories, ...book.tags].join(" ")),
@@ -27,7 +28,7 @@ export function SearchBar({ initialQuery = "", compact = false }: { initialQuery
   const [activeIndex, setActiveIndex] = useState(-1);
   const inputRef = useRef<HTMLInputElement>(null);
   const fuse = useMemo(() => new Fuse(documents, {
-    keys: [{ name: "title", weight: 4 }, { name: "originalTitle", weight: 2 }, { name: "author", weight: 2 }, "translator", "category", "subjects"],
+    keys: [{ name: "title", weight: 4 }, { name: "originalTitle", weight: 2 }, { name: "author", weight: 2 }, { name: "authorAr", weight: 2 }, "translator", "category", "subjects"],
     threshold: 0.32,
     ignoreLocation: true,
     includeScore: true,
@@ -107,7 +108,7 @@ export function SearchBar({ initialQuery = "", compact = false }: { initialQuery
               className={`flex w-full items-center gap-3 rounded-xl px-3 py-3 text-left transition ${activeIndex === index ? "bg-blue-soft" : "hover:bg-slate-50"}`}
             >
               <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-navy/5 text-institutional">{book.author ? <UserRound size={17} /> : <Search size={17} />}</span>
-              <span className="min-w-0 flex-1"><span className="block truncate text-sm font-bold text-navy">{book.title}</span><span className="mt-0.5 block truncate text-xs text-slate-500">{book.author || categoryName(book.category)}</span></span>
+              <span className="min-w-0 flex-1"><span className="block truncate text-sm font-bold text-navy">{book.title}</span><span className="mt-0.5 block truncate text-xs text-slate-500">{book.author ? `${book.author} · ${book.authorAr}` : categoryName(book.category)}</span></span>
               <ArrowUpRight size={16} className="shrink-0 text-slate-400" />
             </button>
           ))}

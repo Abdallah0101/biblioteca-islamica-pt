@@ -1,6 +1,6 @@
 # Biblioteca Islâmica em Português
 
-Biblioteca digital gratuita de livros islâmicos em língua portuguesa, desenvolvida por **Sheikh Abu Malik Abdullah** sob o patrocínio da **WAMY Brasil**.
+Biblioteca digital gratuita de livros islâmicos em língua portuguesa, com gerenciamento e supervisão editorial de **Sheikh Abu Malik Abdullah**, sob o patrocínio da **WAMY Brasil**.
 
 ## Desenvolvimento
 
@@ -28,7 +28,9 @@ No Git Bash do Windows, prefixe esse comando com `MSYS_NO_PATHCONV=1`.
 
 ## Catálogo
 
-Os dados ficam em `src/data`, separados dos componentes. O catálogo atual contém 88 obras catalogadas do Muslim Library, com autoria conferida no índice do Quran For All e 71 PDFs diretos validados. Diferentes edições e traduções são preservadas.
+Os dados ficam em `src/data`, separados dos componentes. O catálogo contém 88 obras catalogadas do Muslim Library, com autoria conferida no Quran For All, no IslamContent, nas páginas de rosto dos PDFs e em fontes bibliográficas públicas. Há 64 autores ou equipes identificados, todos com nomes em português e árabe; estudiosos e instituições da Arábia Saudita aparecem primeiro no índice de autores. Tradutores ficam em campos separados e diferentes edições são preservadas.
+
+A curadoria está em `src/data/curation.json`. As 71 capas disponíveis em alta resolução foram renderizadas da primeira página dos PDFs originais, com recorte da edição em português quando necessário. As demais obras usam capas tipográficas institucionais. A geração local requer Poppler (`pdftoppm`) e Pillow.
 
 Para atualizar os dados públicos disponíveis:
 

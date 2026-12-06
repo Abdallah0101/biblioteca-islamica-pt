@@ -15,8 +15,8 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   applicationName: siteConfig.name,
   keywords: ["livros islâmicos em português", "biblioteca islâmica", "Alcorão em português", "Hadith", "Islã", "livros islâmicos PDF"],
-  authors: [{ name: siteConfig.developer }],
-  creator: siteConfig.developer,
+  authors: [{ name: siteConfig.manager }],
+  creator: siteConfig.manager,
   publisher: siteConfig.sponsor,
   alternates: { canonical: "/" },
   openGraph: {

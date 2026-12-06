@@ -13,10 +13,13 @@ export interface Book {
   id: string;
   slug: string;
   title: string;
+  titleAr?: string;
   originalTitle: string | null;
   subtitle: string | null;
   author: string | null;
+  authorAr?: string;
   translator: string | null;
+  translatorAr?: string;
   publisher: string | null;
   publicationYear: number | null;
   description: string | null;
@@ -65,6 +68,8 @@ export interface Category {
 export interface Author {
   slug: string;
   name: string;
+  nameAr: string;
   bookIds: string[];
   roles: Array<"author" | "translator">;
+  saudi: boolean;
 }

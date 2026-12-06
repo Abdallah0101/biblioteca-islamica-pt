@@ -12,8 +12,9 @@ import { SearchBar } from "@/components/search-bar";
 const documents = books.map((book) => ({
   book,
   title: normalizeText(book.title),
-  originalTitle: normalizeText(book.originalTitle ?? ""),
+  originalTitle: normalizeText(book.titleAr ?? book.originalTitle ?? ""),
   author: normalizeText(book.author ?? ""),
+  authorAr: normalizeText(book.authorAr ?? ""),
   translator: normalizeText(book.translator ?? ""),
   publisher: normalizeText(book.publisher ?? ""),
   category: normalizeText(`${categoryName(book.category)} ${book.category}`),
@@ -41,7 +42,7 @@ export function Catalog() {
   const order = searchParams.get("ordem") ?? "relevancia";
   const view = searchParams.get("visao") === "lista" ? "list" : "grid";
   const fuse = useMemo(() => new Fuse(documents, {
-    keys: [{ name: "title", weight: 4 }, { name: "originalTitle", weight: 2 }, { name: "author", weight: 2 }, "translator", "publisher", "category", "subjects"],
+    keys: [{ name: "title", weight: 4 }, { name: "originalTitle", weight: 2 }, { name: "author", weight: 2 }, { name: "authorAr", weight: 2 }, "translator", "publisher", "category", "subjects"],
     threshold: 0.32,
     ignoreLocation: true,
     includeScore: true,
@@ -93,7 +94,7 @@ export function Catalog() {
         <div className="mt-5 flex items-center gap-2 border-t border-navy/10 pt-4 text-navy"><SlidersHorizontal size={18} /><h2 className="text-sm font-extrabold">Filtrar o acervo</h2>{activeFilters > 0 && <span className="rounded-full bg-navy px-2 py-0.5 text-[11px] font-bold text-white">{activeFilters}</span>}</div>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <label className="filter-label">Categoria
-            <select className="filter-select" aria-label="Categoria" value={category} onChange={(event) => update("categoria", event.target.value)}><option value="">Todas as categorias</option>{categories.map((item) => <option key={item.slug} value={item.slug}>{item.shortName}</option>)}</select>
+            <select className="filter-select" aria-label="Categoria" value={category} onChange={(event) => update("categoria", event.target.value)}><option value="">Todas as categorias</option>{categories.map((item) => <option key={item.slug} value={item.slug}>{item.shortName} — {item.nameAr}</option>)}</select>
           </label>
           {selectedCategory && selectedCategory.subcategories.length > 0 && <label className="filter-label">Subcategoria
             <select className="filter-select" aria-label="Subcategoria" value={subcategory} onChange={(event) => update("subcategoria", event.target.value)}><option value="">Todas as subcategorias</option>{selectedCategory.subcategories.map((item) => <option key={item.slug} value={item.slug}>{item.name}</option>)}</select>

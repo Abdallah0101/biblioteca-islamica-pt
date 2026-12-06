@@ -5,7 +5,7 @@ import { ArrowLeft, ArrowUpRight, BookOpen, Building2, CalendarDays, Download, E
 import { BookCard } from "@/components/book-card";
 import { BookCover } from "@/components/book-cover";
 import { ShareButton } from "@/components/share-button";
-import { authors, bookTypes, books, categoryName, getBook, getCategory } from "@/lib/catalog";
+import { authors, bookTypes, books, categoryName, categoryNameAr, getBook, getCategory } from "@/lib/catalog";
 import { absoluteUrl } from "@/lib/site";
 
 export const dynamicParams = false;
@@ -34,7 +34,7 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
     "@context": "https://schema.org",
     "@type": "Book",
     name: book.title,
-    alternateName: book.originalTitle ?? undefined,
+    alternateName: book.titleAr ?? book.originalTitle ?? undefined,
     author: book.author ? { "@type": "Person", name: book.author } : undefined,
     translator: book.translator ? { "@type": "Person", name: book.translator } : undefined,
     inLanguage: "pt-BR",
@@ -49,7 +49,7 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
   };
   const details = [
     { label: "Autor", value: book.author, icon: UserRound, href: authorSlug ? `/autores/${authorSlug}/` : undefined },
-    { label: "Tradutor", value: book.translator, icon: Languages },
+    { label: "Tradutor", value: book.translatorAr ? `${book.translator} — ${book.translatorAr}` : book.translator, icon: Languages },
     { label: "Editora", value: book.publisher, icon: Building2 },
     { label: "Ano de publicação", value: book.publicationYear?.toString(), icon: CalendarDays },
     { label: "Páginas", value: book.pageCount?.toString(), icon: FileText },
@@ -76,10 +76,10 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
             </div>
           </aside>
           <div className="min-w-0">
-            <div className="flex flex-wrap items-center gap-2"><Link href={`/categorias/${book.category}/`} className="rounded-full bg-blue-soft px-3 py-1.5 text-xs font-extrabold text-institutional hover:bg-sky/20">{categoryName(book.category)}</Link><span className="rounded-full bg-beige px-3 py-1.5 text-xs font-bold text-slate-600">{bookTypes[book.type]}</span></div>
+            <div className="flex flex-wrap items-center gap-2"><Link href={`/categorias/${book.category}/`} className="rounded-full bg-blue-soft px-3 py-1.5 text-xs font-extrabold text-institutional hover:bg-sky/20">{categoryName(book.category)}<span lang="ar" dir="rtl" className="arabic ml-2 text-sm">{categoryNameAr(book.category)}</span></Link><span className="rounded-full bg-beige px-3 py-1.5 text-xs font-bold text-slate-600">{bookTypes[book.type]}</span></div>
             <h1 className="mt-5 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy sm:text-4xl xl:text-[42px]">{book.title}</h1>
-            {book.originalTitle && <p lang="ar" dir="rtl" className="arabic mt-4 text-left text-3xl font-bold leading-relaxed text-institutional">{book.originalTitle}</p>}
-            {book.author && <p className="mt-4 flex items-center gap-2 text-lg text-slate-600"><UserRound size={20} className="text-gold" /><span>por <strong className="font-bold text-navy">{book.author}</strong></span></p>}
+            {book.titleAr && <p lang="ar" dir="rtl" className="arabic mt-4 text-left text-3xl font-bold leading-relaxed text-institutional">{book.titleAr}</p>}
+            {book.author && <div className="mt-4"><p className="flex items-center gap-2 text-lg text-slate-600"><UserRound size={20} className="text-gold" /><span>por <strong className="font-bold text-navy">{book.author}</strong></span></p><p lang="ar" dir="rtl" className="arabic mt-1 text-left text-xl font-bold text-institutional">{book.authorAr}</p></div>}
             <p className="mt-6 max-w-3xl text-base leading-7 text-slate-600">{book.description || `Esta obra em português está disponível gratuitamente na ${book.sourceName}. A Biblioteca Islâmica organiza o acesso e preserva o encaminhamento à fonte original.`}</p>
             <dl className="mt-8 grid gap-px overflow-hidden rounded-2xl border border-slate-200 bg-slate-200 sm:grid-cols-2 xl:grid-cols-3">
               {details.map(({ label, value, icon: Icon, href }) => <div key={label} className="bg-white p-4"><dt className="flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.09em] text-slate-400"><Icon size={15} className="text-gold" />{label}</dt><dd className="mt-2 text-sm font-bold leading-5 text-navy">{href ? <Link href={href} className="hover:text-institutional">{value}</Link> : value}</dd></div>)}
