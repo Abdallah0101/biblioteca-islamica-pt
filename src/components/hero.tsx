@@ -8,7 +8,7 @@ export function Hero({ bookCount }: { bookCount: number }) {
   return (
     <section className="hero-section relative isolate overflow-hidden border-b border-gold/20">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={asset("/hero-library.svg")} alt="" className="absolute inset-0 -z-20 h-full w-full object-cover object-center" />
+      <img src={asset("/hero-library.webp")} alt="" className="absolute inset-0 -z-20 h-full w-full object-cover object-center" />
       <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(248,244,236,.08)_0%,rgba(255,255,255,.8)_30%,rgba(255,255,255,.96)_55%,rgba(248,244,236,.35)_100%)] max-lg:bg-white/75" />
       <div className="site-container grid min-h-[530px] items-center gap-8 py-10 lg:grid-cols-[1fr_220px] lg:gap-10 lg:py-12">
         <div className="mx-auto max-w-3xl text-center lg:mx-0">
@@ -26,7 +26,7 @@ export function Hero({ bookCount }: { bookCount: number }) {
           <div className="mt-5"><SearchBar /></div>
           <Link href="/livros/" className="button-primary mx-auto mt-5 min-h-12 px-6 text-sm"><BookOpen size={19} />Explorar Biblioteca<ArrowRight size={18} /></Link>
         </div>
-        <aside className="flex items-center justify-center gap-5 rounded-2xl border border-white/70 bg-white/80 p-4 text-center shadow-[0_8px_28px_rgba(16,27,76,.06)] backdrop-blur-md lg:min-h-[290px] lg:flex-col lg:border-l lg:border-gold/40 lg:p-5" aria-label="Patrocínio institucional">
+        <aside className="flex items-center justify-center gap-5 p-2 text-center [text-shadow:0_1px_14px_rgba(255,255,255,.95)] lg:min-h-[290px] lg:flex-col lg:border-l lg:border-gold/40 lg:p-5" aria-label="Patrocínio institucional">
           <div><p className="max-w-[150px] text-[13px] font-bold leading-5 text-navy lg:max-w-none">Um projeto sob o patrocínio da</p><p lang="ar" dir="rtl" className="arabic mt-2 text-base font-bold leading-relaxed text-institutional">{siteConfig.sponsorshipAr}</p></div>
           <a href="https://wamybr.org/pt/about" target="_blank" rel="noopener noreferrer" className="rounded-xl p-1 transition hover:-translate-y-1" aria-label="WAMY Brasil — site oficial"><WamyLogo className="h-[118px] w-[176px]" /></a>
         </aside>

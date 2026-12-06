@@ -39,7 +39,7 @@ export function Footer() {
             <h2 className="footer-title">Patrocínio institucional</h2>
             <p className="mt-5 text-sm text-blue-100/75">Um projeto sob o patrocínio da</p>
             <p lang="ar" dir="rtl" className="arabic mt-2 text-left text-base font-bold text-gold-light">{siteConfig.sponsorshipAr}</p>
-            <a href="https://wamybr.org/pt/about" target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex rounded-2xl bg-white/95 p-3 transition-transform hover:-translate-y-0.5" aria-label="Conhecer a WAMY Brasil"><WamyLogo className="h-[104px] w-[174px]" /></a>
+            <a href="https://wamybr.org/pt/about" target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex p-1 transition-transform hover:-translate-y-0.5" aria-label="Conhecer a WAMY Brasil"><WamyLogo variant="white" className="h-[104px] w-[140px]" /></a>
           </div>
         </div>
         <div className="mt-10 border-t border-white/12 pt-6">

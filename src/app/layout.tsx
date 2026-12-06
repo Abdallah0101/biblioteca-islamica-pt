@@ -26,10 +26,10 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: siteConfig.name,
     description: siteConfig.description,
-    images: [{ url: `${siteConfig.url}/hero-library.svg`, width: 1600, height: 720, alt: siteConfig.name }],
+    images: [{ url: `${siteConfig.url}/hero-library.webp`, width: 1672, height: 941, alt: siteConfig.name }],
   },
-  twitter: { card: "summary_large_image", title: siteConfig.name, description: siteConfig.description, images: [`${siteConfig.url}/hero-library.svg`] },
-  icons: { icon: "/library-logo.svg" },
+  twitter: { card: "summary_large_image", title: siteConfig.name, description: siteConfig.description, images: [`${siteConfig.url}/hero-library.webp`] },
+  icons: { icon: "/library-logo.png" },
 };
 
 export const viewport: Viewport = { themeColor: "#101B4C", colorScheme: "light" };
@@ -41,7 +41,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     name: siteConfig.name,
     alternateName: siteConfig.nameAr,
     url: siteConfig.url,
-    logo: `${siteConfig.url}/library-logo.svg`,
+    logo: `${siteConfig.url}/library-logo.png`,
     sponsor: { "@type": "Organization", name: "WAMY Brasil", url: "https://wamybr.org/pt/about" },
   };
   return (
