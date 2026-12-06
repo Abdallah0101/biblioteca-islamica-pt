@@ -10,7 +10,7 @@ export const dynamicParams = false;
 export function generateStaticParams() { return authors.map((author) => ({ slug: author.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const author = getAuthor((await params).slug);
-  return author ? { title: `Livros de ${author.name}`, description: `Obras de ${author.name} disponíveis na Biblioteca Islâmica em Português.`, alternates: { canonical: `/autores/${author.slug}/` } } : {};
+  return author ? { title: `Livros de ${author.name}`, description: `Obras de ${author.name} disponíveis na Biblioteca Islâmica Portuguesa.`, alternates: { canonical: `/autores/${author.slug}/` } } : {};
 }
 
 export default async function AuthorPage({ params }: { params: Promise<{ slug: string }> }) {

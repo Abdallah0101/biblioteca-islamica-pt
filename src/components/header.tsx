@@ -50,7 +50,7 @@ export function Header() {
         </button>
       </div>
       {open && (
-        <div className="fixed inset-x-0 top-[88px] bottom-0 z-40 bg-navy/25 backdrop-blur-sm min-[1120px]:hidden" onClick={() => setOpen(false)}>
+        <div className="fixed inset-x-0 top-[88px] h-[calc(100dvh-88px)] z-40 overflow-y-auto bg-navy/25 backdrop-blur-sm min-[1120px]:hidden" onClick={() => setOpen(false)}>
           <nav id="mobile-menu" aria-label="Navegação móvel" className="ml-auto h-full w-[min(88vw,380px)] overflow-y-auto bg-white p-5 shadow-2xl" onClick={(event) => event.stopPropagation()}>
             <p className="mb-4 px-3 text-xs font-bold uppercase tracking-[0.16em] text-slate-400">Navegação <span lang="ar" dir="rtl" className="arabic float-right text-sm">التنقل</span></p>
             <div className="space-y-1.5">

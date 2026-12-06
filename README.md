@@ -1,4 +1,4 @@
-# Biblioteca Islâmica em Português
+# Biblioteca Islâmica Portuguesa
 
 Biblioteca digital gratuita de livros islâmicos em língua portuguesa, com gerenciamento e supervisão editorial de **Sheikh Abu Malik Abdullah**, sob o patrocínio da **WAMY Brasil**.
 

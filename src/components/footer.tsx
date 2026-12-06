@@ -43,7 +43,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-10 border-t border-white/12 pt-6">
-          <div className="flex flex-col gap-4 text-xs leading-5 text-blue-100/65 sm:flex-row sm:items-center sm:justify-between"><p>© {new Date().getFullYear()} Biblioteca Islâmica em Português. Conteúdo próprio da plataforma.</p><p className="inline-flex items-center gap-2"><BookOpen size={15} className="text-gold-light" /> Gerenciamento e supervisão: <strong className="font-semibold text-white">{siteConfig.manager}</strong></p></div>
+          <div className="flex flex-col gap-4 text-xs leading-5 text-blue-100/65 sm:flex-row sm:items-center sm:justify-between"><p>© {new Date().getFullYear()} Biblioteca Islâmica Portuguesa. Conteúdo próprio da plataforma.</p><p className="inline-flex items-center gap-2"><BookOpen size={15} className="text-gold-light" /> Gerenciamento e supervisão: <strong className="font-semibold text-white">{siteConfig.manager}</strong></p></div>
           <p className="mt-3 max-w-4xl text-xs leading-5 text-blue-100/55">Os direitos das obras disponibilizadas pertencem aos seus respectivos autores, tradutores e editoras.</p>
         </div>
       </div>

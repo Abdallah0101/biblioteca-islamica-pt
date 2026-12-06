@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/page-hero";
 
-export const metadata: Metadata = { title: "Termos de utilização", description: "Condições de uso da Biblioteca Islâmica em Português.", alternates: { canonical: "/termos/" } };
+export const metadata: Metadata = { title: "Termos de utilização", description: "Condições de uso da Biblioteca Islâmica Portuguesa.", alternates: { canonical: "/termos/" } };
 export default function TermsPage() {
   return <><PageHero eyebrow="Uso responsável" title="Termos de utilização" description="Orientações para utilizar o catálogo e acessar as fontes das obras." /><div className="site-container section-padding"><article className="prose-institutional"><h2>Finalidade da plataforma</h2><p>A biblioteca destina-se exclusivamente a facilitar a pesquisa e o acesso a conhecimento islâmico em português. O uso é gratuito e não exige registro.</p><h2>Catálogo e disponibilidade</h2><p>Os registros refletem informações obtidas nas fontes consultadas. Links externos podem mudar ou ficar indisponíveis sem aviso. Quando identificamos um problema, procuramos sinalizá-lo ou corrigir o encaminhamento.</p><h2>Uso das obras</h2><p>A leitura, cópia, redistribuição e demais usos de cada obra devem respeitar sua licença, os avisos da editora e a legislação aplicável. A existência de um link não substitui essas condições.</p><h2>Contribuições</h2><p>Sugestões devem incluir informações verdadeiras e fontes verificáveis. Conteúdo ofensivo, spam, links maliciosos ou materiais que violem direitos de terceiros poderão ser rejeitados.</p></article></div></>;
 }

@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Biblioteca Islâmica em Português",
+  name: "Biblioteca Islâmica Portuguesa",
   nameAr: "المكتبة الإسلامية البرتغالية",
   shortName: "Biblioteca Islâmica",
   description: "Livros islâmicos em português, reunidos em um só lugar, para facilitar o seu acesso ao conhecimento autêntico do Islã.",

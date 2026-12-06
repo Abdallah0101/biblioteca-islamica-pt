@@ -11,7 +11,7 @@ export function LibraryLogo({ compact = false, inverted = false }: { compact?: b
         </span>
         {!compact && (
           <span className={`library-title-pt mt-1.5 block text-[13px] font-extrabold tracking-[-0.02em] sm:text-[16px] ${inverted ? "text-white" : "text-navy"}`}>
-            Biblioteca Islâmica em Português
+            Biblioteca Islâmica Portuguesa
           </span>
         )}
       </span>

@@ -5,7 +5,7 @@ import { PageHero } from "@/components/page-hero";
 import { WamyLogo } from "@/components/wamy-logo";
 import { siteConfig } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Sobre a biblioteca", description: "Conheça a missão, os critérios de organização e o patrocínio da Biblioteca Islâmica em Português.", alternates: { canonical: "/sobre/" } };
+export const metadata: Metadata = { title: "Sobre a biblioteca", description: "Conheça a missão, os critérios de organização e o patrocínio da Biblioteca Islâmica Portuguesa.", alternates: { canonical: "/sobre/" } };
 
 export default function AboutPage() {
   return (
@@ -14,8 +14,8 @@ export default function AboutPage() {
       <div className="site-container section-padding">
         <div className="grid gap-10 lg:grid-cols-[1fr_340px] xl:gap-16">
           <div className="prose-institutional">
-            <h2>Biblioteca Islâmica em Português</h2>
-            <p>A Biblioteca Islâmica em Português é uma iniciativa dedicada a facilitar o acesso ao conhecimento islâmico, reunindo em um único ambiente digital livros, traduções e obras educacionais disponíveis em língua portuguesa.</p>
+            <h2>Biblioteca Islâmica Portuguesa</h2>
+            <p>A Biblioteca Islâmica Portuguesa é uma iniciativa dedicada a facilitar o acesso ao conhecimento islâmico, reunindo em um único ambiente digital livros, traduções e obras educacionais disponíveis em língua portuguesa.</p>
             <p>Nosso objetivo é tornar o conhecimento mais acessível aos muçulmanos, estudantes, pesquisadores e a todas as pessoas interessadas em conhecer o Islã.</p>
             <p>Por meio de um acervo organizado por categorias, autores e assuntos, buscamos facilitar a pesquisa, o estudo e a leitura de obras islâmicas.</p>
             <h2>Nossa missão</h2>
