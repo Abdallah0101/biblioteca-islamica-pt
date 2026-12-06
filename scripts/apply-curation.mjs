@@ -3,6 +3,7 @@ import { readFile, writeFile } from "node:fs/promises";
 const root = new URL("../src/data/", import.meta.url);
 const books = JSON.parse(await readFile(new URL("books.json", root), "utf8"));
 const curation = JSON.parse(await readFile(new URL("curation.json", root), "utf8"));
+const categories = JSON.parse(await readFile(new URL("categories.json", root), "utf8"));
 const ids = new Set(books.map((book) => book.id));
 const missing = books.filter((book) => !curation[book.id]);
 const extra = Object.keys(curation).filter((id) => !ids.has(id));
@@ -32,7 +33,11 @@ const curatedBooks = books.map((book) => {
   return curated;
 });
 
+curatedBooks.sort((a, b) => Number(Boolean(curation[b.id].saudi)) - Number(Boolean(curation[a.id].saudi)) || a.title.localeCompare(b.title, "pt-BR"));
+const usedCategories = new Set(curatedBooks.map((book) => book.category));
+const populatedCategories = categories.filter((category) => usedCategories.has(category.slug));
 const authors = [...authorsMap.values()].sort((a, b) => Number(b.saudi) - Number(a.saudi) || a.name.localeCompare(b.name, "pt-BR"));
 await writeFile(new URL("books.json", root), `${JSON.stringify(curatedBooks, null, 2)}\n`);
 await writeFile(new URL("authors.json", root), `${JSON.stringify(authors, null, 2)}\n`);
-console.log(`Curadoria aplicada: ${curatedBooks.length} obras e ${authors.length} autores/equipes; ${authors.filter((author) => author.saudi).length} registros de estudiosos ou instituições da Arábia Saudita.`);
+await writeFile(new URL("categories.json", root), `${JSON.stringify(populatedCategories, null, 2)}\n`);
+console.log(`Curadoria aplicada: ${curatedBooks.length} obras, ${authors.length} autores/equipes e ${populatedCategories.length} categorias com livros; ${authors.filter((author) => author.saudi).length} registros sauditas.`);

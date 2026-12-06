@@ -5,7 +5,7 @@ import { usePathname, useSearchParams } from "next/navigation";
 import { basePath } from "@/lib/site";
 import Fuse from "fuse.js";
 import { Grid2X2, List, RotateCcw, SlidersHorizontal } from "lucide-react";
-import { authors, books, categories, categoryName, normalizeText } from "@/lib/catalog";
+import { authors, books, categories, categoryName, normalizeText, saudiAuthorNames } from "@/lib/catalog";
 import { BookCard } from "@/components/book-card";
 import { SearchBar } from "@/components/search-bar";
 
@@ -67,7 +67,7 @@ export function Catalog() {
       if (order === "az") return a.title.localeCompare(b.title, "pt-BR");
       if (order === "za") return b.title.localeCompare(a.title, "pt-BR");
       if (order === "recentes") return (b.createdAt ?? "").localeCompare(a.createdAt ?? "");
-      return Number(b.featured) - Number(a.featured) || a.priority - b.priority || a.title.localeCompare(b.title, "pt-BR");
+      return Number(saudiAuthorNames.has(b.author ?? "")) - Number(saudiAuthorNames.has(a.author ?? "")) || a.title.localeCompare(b.title, "pt-BR");
     });
   }, [author, category, format, fuse, level, order, publisher, query, subcategory, translator]);
 

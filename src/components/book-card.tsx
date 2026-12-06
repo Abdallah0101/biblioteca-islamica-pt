@@ -30,7 +30,7 @@ export function BookCard({ book, layout = "grid", priority = false }: { book: Bo
         <p lang="ar" dir="rtl" className="arabic mt-2 line-clamp-2 min-h-[2.8rem] text-left text-[18px] font-bold leading-[1.45] text-institutional">{book.titleAr}</p>
         <p className="mt-2 line-clamp-2 text-xs leading-5 text-slate-600">{book.author}</p>
         <p lang="ar" dir="rtl" className="arabic mt-1 line-clamp-1 text-left text-sm leading-6 text-slate-500">{book.authorAr}</p>
-        <div className="mt-auto flex gap-1.5 pt-3"><BookActions book={book} canDownload={Boolean(canDownload)} compact /></div>
+        <div className="mt-auto flex flex-col gap-1.5 pt-3 sm:flex-row"><BookActions book={book} canDownload={Boolean(canDownload)} compact /></div>
       </div>
     </article>
   );

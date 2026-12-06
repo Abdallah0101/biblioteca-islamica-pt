@@ -30,7 +30,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-navy/8 bg-white/95 shadow-[0_2px_16px_rgba(16,27,76,0.04)] backdrop-blur-xl">
+    <header className="site-header sticky top-0 z-50 border-b border-navy/8 bg-white/95 shadow-[0_2px_16px_rgba(16,27,76,0.04)] backdrop-blur-xl">
       <div className="site-container flex h-[88px] items-center justify-between gap-4">
         <Link href="/" aria-label="Biblioteca Islâmica — Início" className="shrink-0 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky"><LibraryLogo /></Link>
         <div className="mx-1 hidden h-9 w-px bg-gold/35 min-[1200px]:block" />

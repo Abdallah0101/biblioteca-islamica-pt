@@ -74,8 +74,15 @@ button, select { cursor: pointer; }
 }
 
 @media (max-width: 640px) {
-  .hero-section img { object-position: 43% center; }
+  .hero-section img { object-position: left center; }
   .category-card { min-height: 190px; }
+}
+
+@media (max-width: 359px) {
+  .site-header .library-title-pt { display: none; }
+  .site-header .library-title-ar { font-size: 14px; }
+  .site-header .library-mark { height: 40px; width: 46px; }
+  .site-header .library-logo { gap: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

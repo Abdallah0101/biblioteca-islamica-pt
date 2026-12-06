@@ -6,6 +6,7 @@ import type { Author, Book, Category } from "@/lib/types";
 export const books = booksData as Book[];
 export const authors = authorsData as Author[];
 export const categories = categoriesData as Category[];
+export const saudiAuthorNames = new Set(authors.filter((author) => author.saudi).map((author) => author.name));
 
 export const primaryCategorySlugs = [
   "alcorao",
