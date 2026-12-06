@@ -1,0 +1,37 @@
+name: Informar link quebrado
+description: Comunique um endereço de leitura ou download indisponível.
+title: "[Link quebrado] "
+labels: ["link quebrado"]
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: Nome
+    validations:
+      required: true
+  - type: input
+    id: email
+    attributes:
+      label: E-mail (opcional)
+    validations:
+      required: false
+  - type: input
+    id: livro
+    attributes:
+      label: Livro ou página afetada
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link que não está funcionando
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: mensagem
+    attributes:
+      label: O que acontece ao abrir o link?
+      description: Informe o erro apresentado e, se possível, um endereço alternativo oficial.
+    validations:
+      required: true

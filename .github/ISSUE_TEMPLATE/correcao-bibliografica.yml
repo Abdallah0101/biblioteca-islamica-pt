@@ -1,0 +1,44 @@
+name: Solicitar correção bibliográfica
+description: Corrija título, autoria, tradução, categoria ou outro dado do catálogo.
+title: "[Correção] "
+labels: ["correção bibliográfica"]
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: Nome
+    validations:
+      required: true
+  - type: input
+    id: email
+    attributes:
+      label: E-mail (opcional)
+    validations:
+      required: false
+  - type: input
+    id: livro
+    attributes:
+      label: Livro ou página
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link do registro na biblioteca
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: correcao
+    attributes:
+      label: Qual informação deve ser corrigida?
+      description: Descreva o dado atual e a correção necessária.
+    validations:
+      required: true
+  - type: input
+    id: evidencia
+    attributes:
+      label: Fonte que confirma a correção
+      placeholder: https://
+    validations:
+      required: true

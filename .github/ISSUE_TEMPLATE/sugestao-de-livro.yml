@@ -1,0 +1,45 @@
+name: Sugerir um livro
+description: Indique uma obra islâmica em português e sua fonte.
+title: "[Sugestão] "
+labels: ["sugestão de livro"]
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: Nome
+      description: Como podemos identificar você na contribuição?
+    validations:
+      required: true
+  - type: input
+    id: email
+    attributes:
+      label: E-mail (opcional)
+    validations:
+      required: false
+  - type: input
+    id: titulo
+    attributes:
+      label: Título da obra
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Link da fonte ou do livro
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: mensagem
+    attributes:
+      label: Informações adicionais
+      description: Informe autor, tradutor, editora ou outras informações confirmadas.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Confirmação
+      options:
+        - label: Verifiquei que a fonte informada é pública e não inventei dados bibliográficos.
+          required: true

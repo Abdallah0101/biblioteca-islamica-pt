@@ -1,0 +1,7 @@
+import type { Metadata } from "next";
+import { PageHero } from "@/components/page-hero";
+
+export const metadata: Metadata = { title: "Política de privacidade", description: "Informações sobre privacidade e ausência de coleta de dados na biblioteca.", alternates: { canonical: "/privacidade/" } };
+export default function PrivacyPage() {
+  return <><PageHero eyebrow="Privacidade" title="Política de privacidade" description="Uma biblioteca aberta, sem contas de leitor e sem rastreamento publicitário." /><div className="site-container section-padding"><article className="prose-institutional"><h2>Dados dos visitantes</h2><p>A navegação e a pesquisa no catálogo não exigem cadastro. A plataforma não possui contas de leitor, não vende dados e não utiliza publicidade comportamental.</p><h2>Pesquisa e filtros</h2><p>As pesquisas são processadas no próprio navegador sobre o catálogo estático. Os termos podem aparecer na URL para permitir compartilhamento dos filtros, mas não são enviados a um servidor da biblioteca.</p><h2>Contribuições pelo GitHub</h2><p>Ao escolher enviar uma sugestão ou correção, você será direcionado ao GitHub. O envio e os dados fornecidos nesse formulário ficam sujeitos às políticas do GitHub. Não preencha dados pessoais sensíveis.</p><h2>Fontes externas</h2><p>Ao abrir uma capa, página de leitura ou PDF de outra instituição, sua navegação passa a estar sujeita às políticas dessa instituição. A biblioteca não controla seus registros de acesso ou cookies.</p></article></div></>;
+}

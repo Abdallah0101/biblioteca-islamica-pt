@@ -1,0 +1,297 @@
+[
+  {
+    "slug": "abdel-aziez-bin-abdel-allah-bin-baz",
+    "name": "Abdel Aziez bin Abdel Allah bin Baz",
+    "bookIds": [
+      "muslim-library-15836"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "abdullah-al-mussleh-salah-assaui",
+    "name": "Abdullah Al Mussleh, Salah Assaui",
+    "bookIds": [
+      "muslim-library-15887"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "abdullah-bin-hadi-al-qahtani",
+    "name": "Abdullah Bin Hadi Al-Qahtani",
+    "bookIds": [
+      "muslim-library-35422",
+      "muslim-library-35414"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "abdur-rahman-al-bacha",
+    "name": "Abdur Rahman al Bacha",
+    "bookIds": [
+      "muslim-library-15803"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "abu-karim-el-marakshy",
+    "name": "Abu Karim El-Marakshy",
+    "bookIds": [
+      "muslim-library-27248"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "ali-attantawy",
+    "name": "Ali Attantawy",
+    "bookIds": [
+      "muslim-library-15806"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "ameen-aldeen-muhammad-ibrahim",
+    "name": "Ameen Aldeen Muhammad Ibrahim",
+    "bookIds": [
+      "muslim-library-5472"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "atumane-juma-braimo",
+    "name": "Atumane Juma Braimo",
+    "bookIds": [
+      "muslim-library-15844"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "bilal-philips",
+    "name": "Bilal Philips",
+    "bookIds": [
+      "muslim-library-2447",
+      "muslim-library-15827",
+      "muslim-library-15797"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "dr-abd-ar-rahman-bin-abd-al-karim-ash-sheha",
+    "name": "Dr. Abd Ar-Rahman bin Abd Al-Karim Ash-Sheha",
+    "bookIds": [
+      "muslim-library-24931"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "e-da-wah-committee-edc",
+    "name": "E-Da`wah Committee (EDC)",
+    "bookIds": [
+      "muslim-library-4955"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "fadia-abdul-rahman",
+    "name": "Fádia Abdul rahman",
+    "bookIds": [
+      "muslim-library-4437"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "faten-sabri",
+    "name": "Faten Sabri",
+    "bookIds": [
+      "muslim-library-39310"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "hakam-a-zummo-al-aqily",
+    "name": "Hakam A. Zummo Al-Aqily",
+    "bookIds": [
+      "muslim-library-15890"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "i-a-ibrahim",
+    "name": "I.A. Ibrahim",
+    "bookIds": [
+      "muslim-library-5919"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "jamaal-zarabozo",
+    "name": "Jamaal Zarabozo",
+    "bookIds": [
+      "muslim-library-4441"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "laurence-b-brown-md",
+    "name": "Laurence B. Brown MD",
+    "bookIds": [
+      "muslim-library-15849"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "leticia-de-paula-gouvea",
+    "name": "Letícia de Paula Gouvêa",
+    "bookIds": [
+      "muslim-library-4439"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "m-yiossuf-m-adamdy",
+    "name": "M. Yiossuf M. Adamdy",
+    "bookIds": [
+      "muslim-library-15791"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "muhammad-bin-jamil-zino",
+    "name": "Muhammad bin Jamil Zino",
+    "bookIds": [
+      "muslim-library-15800"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "muhammad-ibn-saleh-al-othaimeen",
+    "name": "Muhammad ibn Saleh al-Othaimeen",
+    "bookIds": [
+      "muslim-library-15794"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "muhammad-nashiruddin-al-albani",
+    "name": "Muhammad Nashiruddin Al-Albani",
+    "bookIds": [
+      "muslim-library-27251"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "muhammed-bin-abdul-wahab",
+    "name": "Muhammed Bin Abdul Wahab",
+    "bookIds": [
+      "muslim-library-15788"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "naji-ibrahim-arfaj",
+    "name": "Naji Ibrahim Arfaj",
+    "bookIds": [
+      "muslim-library-24936",
+      "muslim-library-27254",
+      "muslim-library-15852"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "ninevah-barreiros",
+    "name": "Ninevah Barreiros",
+    "bookIds": [
+      "muslim-library-4440"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "saalih-bin-abdulaziz-aal-ish-sheikh",
+    "name": "Saalih Bin Abdulaziz Aal-ish-Sheikh",
+    "bookIds": [
+      "muslim-library-15838"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "shabir-ally",
+    "name": "Shabir Ally",
+    "bookIds": [
+      "muslim-library-24926"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "tarek-youssef-fawaz",
+    "name": "Tarek Youssef Fawaz",
+    "bookIds": [
+      "muslim-library-25550"
+    ],
+    "roles": [
+      "author"
+    ]
+  },
+  {
+    "slug": "www-islamic-message-net",
+    "name": "www.islamic-message.net",
+    "bookIds": [
+      "muslim-library-27479"
+    ],
+    "roles": [
+      "author"
+    ]
+  }
+]
