@@ -4,7 +4,64 @@
     "name": "Abdul Aziz bin Abdullah bin Baz",
     "nameAr": "عبد العزيز بن عبد الله بن باز",
     "bookIds": [
-      "muslim-library-15836"
+      "muslim-library-15836",
+      "islamhouse-2836937",
+      "islamhouse-2797160",
+      "islamhouse-2846591",
+      "islamhouse-2846594",
+      "islamhouse-2846597",
+      "islamhouse-2846598",
+      "islamhouse-2846599",
+      "islamhouse-2846600",
+      "islamhouse-2846601",
+      "islamhouse-2846602",
+      "islamhouse-2846603",
+      "islamhouse-2846604",
+      "islamhouse-2806153",
+      "islamhouse-2836357",
+      "islamhouse-2784712"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "abdul-aziz-ibn-ibrahim-al-omari",
+    "name": "Abdul Aziz ibn Ibrahim Al-Omari",
+    "nameAr": "عبد العزيز بن إبراهيم العمري",
+    "bookIds": [
+      "islamhouse-2836331",
+      "islamhouse-2836317"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "abdul-malik-al-qasim",
+    "name": "Abdul Malik Al-Qasim",
+    "nameAr": "عبد الملك القاسم",
+    "bookIds": [
+      "islamhouse-2804241"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "abdul-muhsin-al-qasim",
+    "name": "Abdul Muhsin Al-Qasim",
+    "nameAr": "عبد المحسن بن محمد القاسم",
+    "bookIds": [
+      "islamhouse-2840980",
+      "islamhouse-2837837",
+      "islamhouse-2837747",
+      "islamhouse-2840903",
+      "islamhouse-2837723",
+      "instituto-islamico-mutun-talib-al-ilm"
     ],
     "roles": [
       "author"
@@ -73,11 +130,25 @@
     "saudi": true
   },
   {
+    "slug": "abdullah-ibn-salih-al-qusayr",
+    "name": "Abdullah ibn Salih Al-Qusayr",
+    "nameAr": "عبد الله بن صالح القصير",
+    "bookIds": [
+      "islamhouse-2796501"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
     "slug": "abdur-rahman-ibn-nasir-al-sa-di",
     "name": "Abdur Rahman ibn Nasir Al-Sa’di",
     "nameAr": "عبد الرحمن بن ناصر السعدي",
     "bookIds": [
-      "muslim-library-2529"
+      "muslim-library-2529",
+      "islamhouse-2842555",
+      "islamhouse-2834115"
     ],
     "roles": [
       "author"
@@ -97,12 +168,52 @@
     "saudi": true
   },
   {
+    "slug": "aidh-ibn-abdullah-al-qarni",
+    "name": "Aidh ibn Abdullah Al-Qarni",
+    "nameAr": "عائض بن عبد الله القرني",
+    "bookIds": [
+      "islamic-bulletin-nao-estejas-triste"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "comite-cientifico-da-presidencia-de-assuntos-religiosos-das-duas-mesquitas-sagradas",
+    "name": "Comitê científico da Presidência de Assuntos Religiosos das Duas Mesquitas Sagradas",
+    "nameAr": "اللجنة العلمية برئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي و موقع رسالة الحرمين risala.prh.gov.sa",
+    "bookIds": [
+      "islamhouse-2846592",
+      "islamhouse-2846593",
+      "islamhouse-2844256",
+      "islamhouse-2842852"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
     "slug": "complexo-de-impressao-do-alcorao-do-rei-fahd",
     "name": "Complexo de Impressão do Alcorão do Rei Fahd",
     "nameAr": "مجمع الملك فهد لطباعة المصحف الشريف",
     "bookIds": [
       "muslim-library-2531",
       "muslim-library-4138"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "dr-abdullah-ibn-hamoud-al-furaih",
+    "name": "Dr. Abdullah Ibn Hamoud Al Furaih",
+    "nameAr": "عبد الله بن حمود الفريح",
+    "bookIds": [
+      "islamhouse-2829865",
+      "islamhouse-2836749"
     ],
     "roles": [
       "author"
@@ -135,11 +246,26 @@
     "saudi": true
   },
   {
+    "slug": "dr-fahd-yahya-al-ammary",
+    "name": "Dr. Fahd Yahya Al-Ammary",
+    "nameAr": "فهد بن يحيى العماري",
+    "bookIds": [
+      "islamhouse-2830753",
+      "islamhouse-2829464",
+      "islamhouse-2831812"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
     "slug": "grupo-de-estudiosos",
     "name": "Grupo de estudiosos",
     "nameAr": "مجموعة من العلماء",
     "bookIds": [
-      "muslim-library-2845"
+      "muslim-library-2845",
+      "islamhouse-2812401"
     ],
     "roles": [
       "author"
@@ -152,6 +278,68 @@
     "nameAr": "مجموعة من العلماء بوزارة الشؤون الإسلامية بالمملكة العربية السعودية",
     "bookIds": [
       "muslim-library-4437"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "khalid-al-qulaiwi",
+    "name": "Khalid Al-Qulaiwi",
+    "nameAr": "خالد الخليوي",
+    "bookIds": [
+      "islamhouse-2835694"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "khalid-ibn-ali-al-mushayqih",
+    "name": "Khalid ibn Ali Al-Mushayqih",
+    "nameAr": "خالد بن علي المشيقح",
+    "bookIds": [
+      "islamhouse-2793673"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "majed-s-al-rassi",
+    "name": "Majed S. Al-Rassi",
+    "nameAr": "ماجد بن سليمان الرسي",
+    "bookIds": [
+      "islamhouse-2831036",
+      "islamhouse-2836975",
+      "islamhouse-2836848",
+      "islamhouse-2835171",
+      "islamhouse-2835136",
+      "islamhouse-2834435",
+      "islamhouse-2834434",
+      "islamhouse-2846720",
+      "islamhouse-2835470",
+      "islamhouse-2834962",
+      "islamhouse-2834960",
+      "islamhouse-2834959",
+      "islamhouse-2834958",
+      "islamhouse-2834957",
+      "islamhouse-2834760"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "maneh-hammad-al-johani",
+    "name": "Maneh Hammad Al-Johani",
+    "nameAr": "مانع حماد الجهني",
+    "bookIds": [
+      "islamic-bulletin-a-verdade-sobre-jesus"
     ],
     "roles": [
       "author"
@@ -175,7 +363,12 @@
     "name": "Muhammad ibn Abdul Wahhab",
     "nameAr": "محمد بن عبد الوهاب",
     "bookIds": [
-      "muslim-library-15788"
+      "muslim-library-15788",
+      "islamhouse-2830580",
+      "islamhouse-2836183",
+      "islamhouse-2837096",
+      "islamhouse-2831643",
+      "islamhouse-2830861"
     ],
     "roles": [
       "author"
@@ -200,7 +393,39 @@
     "name": "Muhammad ibn Saleh Al-Uthaimin",
     "nameAr": "محمد بن صالح العثيمين",
     "bookIds": [
-      "muslim-library-15794"
+      "muslim-library-15794",
+      "islamhouse-2836145",
+      "islamhouse-2804245",
+      "islamhouse-2846585",
+      "islamhouse-2837180",
+      "islamhouse-2834122",
+      "islamhouse-2800501",
+      "islamhouse-2844781",
+      "islamhouse-735659",
+      "islamhouse-735640"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "naji-ibrahim-arfaj",
+    "name": "Naji Ibrahim Arfaj",
+    "nameAr": "ناجي بن إبراهيم أرفاج",
+    "bookIds": [
+      "muslim-library-2443",
+      "muslim-library-24936",
+      "muslim-library-27254",
+      "muslim-library-15852",
+      "islamhouse-2830434",
+      "islamhouse-2828421",
+      "islamhouse-2847019",
+      "islamhouse-2836432",
+      "islamhouse-2836431",
+      "islamhouse-2836433",
+      "islamhouse-2828422",
+      "islamhouse-2828420"
     ],
     "roles": [
       "author"
@@ -232,6 +457,33 @@
     "saudi": true
   },
   {
+    "slug": "saleh-bin-ganim-al-sadlan",
+    "name": "Saleh bin Ganim Al-Sadlan",
+    "nameAr": "صالح بن غانم السدلان",
+    "bookIds": [
+      "islamhouse-2818915"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
+    "slug": "salih-bin-fawzan-al-fawzan",
+    "name": "Salih bin Fawzan Al-Fawzan",
+    "nameAr": "صالح بن فوزان الفوزان",
+    "bookIds": [
+      "islamhouse-2820845",
+      "islamhouse-2838045",
+      "islamhouse-2794972",
+      "islamhouse-2783387"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
     "slug": "salih-ibn-abdulaziz-al-sheikh",
     "name": "Salih ibn Abdulaziz Al-Sheikh",
     "nameAr": "صالح بن عبد العزيز آل الشيخ",
@@ -242,6 +494,18 @@
       "author"
     ],
     "saudi": true
+  },
+  {
+    "slug": "abdullah-ibn-muhammad-as-salafi",
+    "name": "Abdullah ibn Muhammad As-Salafi",
+    "nameAr": "عبد الله بن محمد السلفي",
+    "bookIds": [
+      "islamhouse-2834125"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
   },
   {
     "slug": "abdur-rahman-raafat-al-basha",
@@ -260,7 +524,8 @@
     "name": "Abu Ameenah Bilal Philips",
     "nameAr": "أبو أمينة بلال فيلبس",
     "bookIds": [
-      "muslim-library-2447"
+      "muslim-library-2447",
+      "islamic-bulletin-os-fundamentos-do-tawheed-o-monoteismo-puro"
     ],
     "roles": [
       "author"
@@ -286,6 +551,18 @@
     "nameAr": "أبو زكريا يحيى بن شرف النووي",
     "bookIds": [
       "muslim-library-2518"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "ahmad-mazloum",
+    "name": "Ahmad Mazloum",
+    "nameAr": "أحمد مظلوم",
+    "bookIds": [
+      "islamhouse-2829223"
     ],
     "roles": [
       "author"
@@ -331,11 +608,57 @@
     "saudi": false
   },
   {
+    "slug": "associacao-de-dawah-e-educacao-em-linguas-africanas",
+    "name": "Associação de Dawah e Educação em Línguas Africanas",
+    "nameAr": "جمعية الدعوة و التعليم باللغات الأفريقية",
+    "bookIds": [
+      "islamhouse-2847212",
+      "islamhouse-2847210",
+      "islamhouse-2847208",
+      "islamhouse-2847207",
+      "islamhouse-2847206",
+      "islamhouse-2847205",
+      "islamhouse-2847202",
+      "islamhouse-2847201",
+      "islamhouse-2846695"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "associacao-waqt-al-hiwar-para-dawah-eletronica",
+    "name": "Associação Waqt Al-Hiwar para Dawah Eletrônica",
+    "nameAr": "جمعية وقت الحوار للدعوة الإلكترونية",
+    "bookIds": [
+      "islamhouse-2843581"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
     "slug": "atumane-juma-braimo",
     "name": "Atumane Juma Braimo",
     "nameAr": "عثمان جمعة إبراهيم",
     "bookIds": [
       "muslim-library-15844"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "autor-nao-informado",
+    "name": "Autor não informado",
+    "nameAr": "المؤلف غير مذكور",
+    "bookIds": [
+      "islamhouse-2829012",
+      "islamhouse-2799216",
+      "islamhouse-2829275"
     ],
     "roles": [
       "author"
@@ -356,6 +679,30 @@
     "saudi": false
   },
   {
+    "slug": "centro-de-dawah-e-orientacao-do-sul-de-meca",
+    "name": "Centro de Dawah e Orientação do Sul de Meca",
+    "nameAr": "جمعية الدعوة والإرشاد وتوعية الجاليات بجنوب مكة",
+    "bookIds": [
+      "islamhouse-2838035"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "dr-imran-sebastiao-teka",
+    "name": "Dr. Imran Sebastião Teka",
+    "nameAr": "عمران سباستياو تيكا",
+    "bookIds": [
+      "islamhouse-2836997"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
     "slug": "e-da-wah-committee-edc",
     "name": "E-Da’wah Committee (EDC)",
     "nameAr": "لجنة الدعوة الإلكترونية",
@@ -368,11 +715,59 @@
     "saudi": false
   },
   {
+    "slug": "equipe-cientifica-da-associacao-de-servico-ao-conteudo-islamico-em-idiomas",
+    "name": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "nameAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات و جمعية الدعوة والإرشاد وتوعية الجاليات بالربوة",
+    "bookIds": [
+      "islamhouse-2831569",
+      "islamhouse-2846639",
+      "islamhouse-2840386",
+      "islamhouse-2840324",
+      "islamhouse-2840053",
+      "islamhouse-2839291",
+      "islamhouse-2835695",
+      "islamhouse-2840387",
+      "islamhouse-2840002",
+      "islamhouse-2839035",
+      "islamhouse-2838962",
+      "islamhouse-2838720"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "equipe-do-centro-osoul",
+    "name": "Equipe do Centro Osoul",
+    "nameAr": "الفريق العلمي لمركز أصول",
+    "bookIds": [
+      "islamhouse-2833760"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "equipe-instituto-islamico-brasileiro",
+    "name": "Equipe Instituto Islâmico Brasileiro",
+    "nameAr": "فريق المعهد الإسلامي البرازيلي",
+    "bookIds": [
+      "instituto-islamico-40-hadith-qudsi"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
     "slug": "equipe-islam-em-linha",
     "name": "Equipe Islam em Linha",
     "nameAr": "فريق موقع إسلام إم لينها",
     "bookIds": [
-      "muslim-library-2525"
+      "muslim-library-2525",
+      "islamic-bulletin-jesus-no-islam"
     ],
     "roles": [
       "author"
@@ -398,7 +793,8 @@
     "bookIds": [
       "muslim-library-15830",
       "muslim-library-15881",
-      "muslim-library-15861"
+      "muslim-library-15861",
+      "islamhouse-449244"
     ],
     "roles": [
       "author"
@@ -423,7 +819,11 @@
     "name": "Equipe The Islamic Bulletin",
     "nameAr": "فريق ذا إسلاميك بوليتن",
     "bookIds": [
-      "muslim-library-2521"
+      "muslim-library-2521",
+      "islamic-bulletin-um-dialogo-entre-cristaos-e-muculmanos",
+      "islamic-bulletin-belas-palavras-do-profeta-mohammad-saw",
+      "islamic-bulletin-recordacao-depois-das-oracoes-obrigatorias",
+      "islamic-bulletin-guia-para-o-hajj-e-umrah"
     ],
     "roles": [
       "author"
@@ -447,7 +847,8 @@
     "name": "Faten Sabri",
     "nameAr": "فاتن صبري",
     "bookIds": [
-      "muslim-library-39310"
+      "muslim-library-39310",
+      "islamhouse-2837407"
     ],
     "roles": [
       "author"
@@ -472,6 +873,33 @@
     "nameAr": "غازي بن علي سلطان داغستاني",
     "bookIds": [
       "muslim-library-723"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "haitham-bin-muhammad-sarhan",
+    "name": "Haitham bin Muhammad Sarhan",
+    "nameAr": "هيثم بن محمد سرحان",
+    "bookIds": [
+      "islamhouse-2830273",
+      "islamhouse-2831926",
+      "islamhouse-2831911"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "haitham-tal-at",
+    "name": "Haitham Tal’at",
+    "nameAr": "هيثم طلعت",
+    "bookIds": [
+      "islamhouse-2836049",
+      "islamhouse-2835715"
     ],
     "roles": [
       "author"
@@ -624,11 +1052,36 @@
     "saudi": false
   },
   {
+    "slug": "mohammad-bin-sulaiman-bin-abdullah-almohanna",
+    "name": "Mohammad bin Sulaiman bin Abdullah Almohanna",
+    "nameAr": "محمد بن سليمان المهنا",
+    "bookIds": [
+      "islamhouse-2847017"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
     "slug": "muhammad-al-shahri",
     "name": "Muhammad Al-Shahri",
     "nameAr": "محمد الشهري",
     "bookIds": [
       "muslim-library-46378"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "muhammad-as-sayed-muhammad",
+    "name": "Muhammad As-Sayed Muhammad",
+    "nameAr": "محمد السيد محمد",
+    "bookIds": [
+      "islamhouse-2834707",
+      "islamhouse-2839195"
     ],
     "roles": [
       "author"
@@ -642,6 +1095,18 @@
     "bookIds": [
       "muslim-library-2523",
       "muslim-library-2524"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "muhammad-mas-ad-yaqut",
+    "name": "Muhammad Mas’ad Yaqut",
+    "nameAr": "محمد مسعد ياقوت",
+    "bookIds": [
+      "islamhouse-332569"
     ],
     "roles": [
       "author"
@@ -673,14 +1138,11 @@
     "saudi": false
   },
   {
-    "slug": "naji-ibrahim-arfaj",
-    "name": "Naji Ibrahim Arfaj",
-    "nameAr": "ناجي بن إبراهيم أرفاج",
+    "slug": "pete-seda",
+    "name": "Pete Seda",
+    "nameAr": "بيت سيدا",
     "bookIds": [
-      "muslim-library-2443",
-      "muslim-library-24936",
-      "muslim-library-27254",
-      "muslim-library-15852"
+      "muslim-library-15791"
     ],
     "roles": [
       "author"
@@ -688,11 +1150,11 @@
     "saudi": false
   },
   {
-    "slug": "pete-seda",
-    "name": "Pete Seda",
-    "nameAr": "بيت سيدا",
+    "slug": "profeta-muhammad",
+    "name": "Profeta Muhammad ﷺ",
+    "nameAr": "النبي محمد ﷺ",
     "bookIds": [
-      "muslim-library-15791"
+      "islamic-bulletin-o-sermao-da-despedida"
     ],
     "roles": [
       "author"
@@ -712,11 +1174,42 @@
     "saudi": false
   },
   {
+    "slug": "shah-waliullah-dehlawi",
+    "name": "Shah Waliullah Dehlawi",
+    "nameAr": "شاه ولي الله الدهلوي",
+    "bookIds": [
+      "instituto-islamico-40-hadith-dehlawi"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "sharif-abdul-azim",
+    "name": "Sharif Abdul Azim",
+    "nameAr": "شريف عبد العظيم",
+    "bookIds": [
+      "islamhouse-204510"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
     "slug": "sheikh-aminuddin-muhammad-ibrahim",
     "name": "Sheikh Aminuddin Muhammad Ibrahim",
     "nameAr": "الشيخ أمين الدين محمد إبراهيم",
     "bookIds": [
-      "muslim-library-5472"
+      "muslim-library-5472",
+      "islamhouse-789869",
+      "islamhouse-789865",
+      "islamhouse-803212",
+      "islamhouse-794228",
+      "islamhouse-794226",
+      "islamhouse-794224",
+      "islamhouse-794867"
     ],
     "roles": [
       "author"
@@ -773,6 +1266,30 @@
     "nameAr": "طارق يوسف فواز",
     "bookIds": [
       "muslim-library-25550"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "turki-bin-ibrahim-al-khanizani",
+    "name": "Turki Bin Ibrahim Al-Khanizani",
+    "nameAr": "تركي بن إبراهيم الخنيزان",
+    "bookIds": [
+      "islamhouse-2829977"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "yazin-al-ghanim",
+    "name": "Yazin Al Ghanim",
+    "nameAr": "يازن الغانم",
+    "bookIds": [
+      "instituto-islamico-criancas-muculmanas"
     ],
     "roles": [
       "author"

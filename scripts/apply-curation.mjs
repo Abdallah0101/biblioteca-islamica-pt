@@ -1,7 +1,10 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const root = new URL("../src/data/", import.meta.url);
-const books = JSON.parse(await readFile(new URL("books.json", root), "utf8"));
+const importedBooks = JSON.parse(await readFile(new URL("books.json", root), "utf8"))
+  .filter((book) => book.id.startsWith("muslim-library-"));
+const supplementalBooks = JSON.parse(await readFile(new URL("supplemental-books.json", root), "utf8"));
+const books = [...importedBooks, ...supplementalBooks];
 const curation = JSON.parse(await readFile(new URL("curation.json", root), "utf8"));
 const categories = JSON.parse(await readFile(new URL("categories.json", root), "utf8"));
 const ids = new Set(books.map((book) => book.id));

@@ -28,9 +28,9 @@ No Git Bash do Windows, prefixe esse comando com `MSYS_NO_PATHCONV=1`.
 
 ## Catálogo
 
-Os dados ficam em `src/data`, separados dos componentes. O catálogo contém 88 obras catalogadas do Muslim Library, com autoria conferida no Quran For All, no IslamContent, nas páginas de rosto dos PDFs e em fontes bibliográficas públicas. Há 64 autores ou equipes identificados, todos com nomes em português e árabe; estudiosos e instituições da Arábia Saudita aparecem primeiro no índice de autores. Tradutores ficam em campos separados e diferentes edições são preservadas.
+Os dados ficam em `src/data`, separados dos componentes. O catálogo contém 231 obras em língua portuguesa: 88 do Muslim Library, 130 do IslamHouse, 9 do The Islamic Bulletin e 4 coleções de leitura online do Instituto Islâmico Brasileiro. A autoria foi conferida nas páginas das instituições, no Quran For All, no IslamContent, nas páginas de rosto dos PDFs e em fontes bibliográficas públicas. Há 98 autores ou equipes identificados, com nomes em português e árabe; estudiosos e instituições da Arábia Saudita aparecem primeiro no índice de autores. Tradutores ficam em campos separados e diferentes edições são preservadas quando correspondem a obras distintas.
 
-A curadoria está em `src/data/curation.json`. As 71 capas disponíveis em alta resolução foram renderizadas da primeira página dos PDFs originais, com recorte da edição em português quando necessário. As demais obras usam capas tipográficas institucionais. A geração local requer Poppler (`pdftoppm`) e Pillow.
+A curadoria está em `src/data/curation.json`, e o acervo complementar deduplicado está em `src/data/supplemental-books.json`. As 84 capas locais incluem imagens renderizadas da primeira página dos PDFs originais e capas fornecidas pelas novas fontes. As demais obras usam capas tipográficas institucionais. A geração das capas do Muslim Library requer Poppler (`pdftoppm`) e Pillow.
 
 Para atualizar os dados públicos disponíveis:
 

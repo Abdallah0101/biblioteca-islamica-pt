@@ -1,90 +1,2021 @@
 {
-  "muslim-library-2518": {"titleAr":"الأربعون حديثًا","author":"Abu Zakaria Yahya ibn Sharaf al-Nawawi","authorAr":"أبو زكريا يحيى بن شرف النووي","translator":"Rodrigo Abu Abdurrahman","translatorAr":"رودريغو أبو عبد الرحمن","category":"hadith","subcategories":["quarenta"]},
-  "muslim-library-2519": {"titleAr":"رياض الصالحين — الجزء الأول","author":"Imam Abu Zakaria Yahya ibn Sharaf al-Nawawi","authorAr":"الإمام أبو زكريا يحيى بن شرف النووي","translator":"Samir El Hayek","translatorAr":"سمير الحايك","category":"hadith","subcategories":["coletaneas"]},
-  "muslim-library-2447": {"titleAr":"الدين الحق","author":"Abu Ameenah Bilal Philips","authorAr":"أبو أمينة بلال فيلبس","category":"introducao"},
-  "muslim-library-4441": {"titleAr":"دليل المسلم الجديد","author":"Jamaal Zarabozo","authorAr":"جمال زارابوزو","translator":"Letícia Gouvêa e Regina Márcia Oliveira de Faria","translatorAr":"ليتيسيا غوفيا وريجينا مارسيا أوليفيرا دي فاريا","category":"novos-muculmanos"},
-  "muslim-library-4442": {"titleAr":"حصن المسلم","author":"Sa’id ibn Ali ibn Wahf Al-Qahtani","authorAr":"سعيد بن علي بن وهف القحطاني","translator":"Sheikh Ali Muhammad Abduni e Dr. Luís Emílio Bolsoni","translatorAr":"الشيخ علي محمد عبدوني والدكتور لويس إميليو بولسوني","category":"suplicas","subcategories":["adhkar"],"saudi":true},
-  "muslim-library-2446": {"titleAr":"محمد رسول الله","author":"Abdurrahman bin Abdul Karim Al-Sheha","authorAr":"عبد الرحمن بن عبد الكريم الشيخة","translator":"Muhammad Isa García","translatorAr":"محمد عيسى غارسيا","category":"sirah","subcategories":["vida-do-profeta"],"saudi":true},
-  "muslim-library-2516": {"titleAr":"الصلاة في الإسلام","author":"Sheikh Taleb Hussein Al-Khazraji","authorAr":"الشيخ طالب حسين الخزرجي","category":"fiqh","subcategories":["oracao"]},
-  "muslim-library-4445": {"titleAr":"كيف اعتنقت الإسلام؟","author":"Laura (Aishah) Andrés Rossi Gougeon","authorAr":"لورا (عائشة) أندريس روسي غوغيون","category":"novos-muculmanos"},
-  "muslim-library-24926": {"titleAr":"١٠١ تناقض في الكتاب المقدس","author":"Shabir Ally","authorAr":"شبير علي","category":"religioes-comparadas"},
-  "muslim-library-2529": {"titleAr":"٣٣ درسًا من سورة يوسف","author":"Abdur Rahman ibn Nasir Al-Sa’di","authorAr":"عبد الرحمن بن ناصر السعدي","category":"alcorao","subcategories":["tafsir"],"saudi":true},
-  "muslim-library-15827": {"titleAr":"البحث عن السلام الداخلي","author":"Bilal Philips","authorAr":"بلال فيلبس","category":"espiritualidade"},
-  "muslim-library-15794": {"titleAr":"عقيدة أهل السنة والجماعة","author":"Muhammad ibn Saleh Al-Uthaimin","authorAr":"محمد بن صالح العثيمين","category":"aqidah","subcategories":["tawhid"],"saudi":true},
-  "muslim-library-4450": {"titleAr":"الأزمة المالية الحالية","author":"Sheikh Khaled Taky Eldin","authorAr":"الشيخ خالد تقي الدين","translator":"Samir El Hayek","translatorAr":"سمير الحايك","category":"fiqh","subcategories":["transacoes"]},
-  "muslim-library-2441": {"titleAr":"هل عقيدة التثليث إلهية حقًا؟","author":"M. A. C. Cave","authorAr":"إم. إيه. سي. كيف","translator":"R. S. Reinboldt","translatorAr":"آر. إس. راينبولدت","category":"religioes-comparadas"},
-  "muslim-library-4444": {"titleAr":"مدرسة قيام الليل","author":"Sheikh Khaled Taky Eldin","authorAr":"الشيخ خالد تقي الدين","category":"fiqh","subcategories":["oracao"]},
-  "muslim-library-4451": {"titleAr":"إنفلونزا الخنازير","author":"Sheikh Khaled Taky Eldin","authorAr":"الشيخ خالد تقي الدين","category":"fiqh","subcategories":["alimentacao"]},
-  "muslim-library-4443": {"titleAr":"ميراث المرأة","author":"Sheikh Khaled Taky Eldin","authorAr":"الشيخ خالد تقي الدين","category":"fiqh","subcategories":["transacoes"]},
-  "muslim-library-15890": {"titleAr":"خير الزاد إلى يوم المعاد","author":"Hakam ibn Adil Zummo Al-Aqily","authorAr":"حكم بن عادل زمو العقيلي","category":"espiritualidade"},
-  "muslim-library-4440": {"titleAr":"رسالة الإسلام","author":"Dr. Abdurrahman bin Abdul Karim Al-Sheha","authorAr":"الدكتور عبد الرحمن بن عبد الكريم الشيخة","translator":"Ninevah Barreiros","translatorAr":"نينيفا باريروس","category":"introducao","saudi":true},
-  "muslim-library-15838": {"titleAr":"الوسطية وأثرها في حياة المسلمين","author":"Salih ibn Abdulaziz Al-Sheikh","authorAr":"صالح بن عبد العزيز آل الشيخ","translator":"Luis Eduardo Chaves de Carvalho e Muhammad Isa García","translatorAr":"لويس إدواردو شافيس دي كارفاليو ومحمد عيسى غارسيا","category":"etica","saudi":true},
-  "muslim-library-5472": {"titleAr":"المرأة في الإسلام","author":"Sheikh Aminuddin Muhammad Ibrahim","authorAr":"الشيخ أمين الدين محمد إبراهيم","category":"mulher"},
-  "muslim-library-723": {"titleAr":"أذكار المسلم اليومية","author":"Gazi ibn Ali Sultan Dagistani","authorAr":"غازي بن علي سلطان داغستاني","category":"suplicas","subcategories":["adhkar"]},
-  "muslim-library-35422": {"titleAr":"عالمية الإسلام","author":"Abdullah Bin Hadi Al-Qahtani","authorAr":"عبد الله بن هادي القحطاني","category":"introducao","saudi":true},
-  "muslim-library-39310": {"titleAr":"الرسالة الحقيقية لعيسى المسيح في القرآن والإنجيل","author":"Faten Sabri","authorAr":"فاتن صبري","category":"religioes-comparadas"},
-  "muslim-library-15878": {"titleAr":"الإسراء والمعراج","author":"Aisha Stacey","authorAr":"عائشة ستايسي","category":"sirah","subcategories":["vida-do-profeta"]},
-  "muslim-library-24931": {"titleAr":"منظور الإسلام عن الجنس","author":"Dr. Abdurrahman bin Abdul Karim Al-Sheha","authorAr":"الدكتور عبد الرحمن بن عبد الكريم الشيخة","category":"familia","saudi":true},
-  "muslim-library-15849": {"titleAr":"اللاأدرية","author":"Laurence B. Brown, MD","authorAr":"لورانس بي. براون","category":"esclarecimentos"},
-  "muslim-library-15806": {"titleAr":"عرض عام لدين الإسلام","author":"Ali Al-Tantawi","authorAr":"علي الطنطاوي","category":"introducao"},
-  "muslim-library-4452": {"titleAr":"أسباب الخشية من الله","author":"Sheikh Khaled Taky Eldin","authorAr":"الشيخ خالد تقي الدين","category":"espiritualidade"},
-  "muslim-library-2445": {"titleAr":"كيف كان إبراهيم وموسى وعيسى ومحمد يصلون؟","author":"Abu Karim Al-Marakshy","authorAr":"أبو كريم المراكشي","category":"religioes-comparadas"},
-  "muslim-library-15836": {"titleAr":"كيفية الصلاة وفق سنة النبي محمد","author":"Abdul Aziz bin Abdullah bin Baz","authorAr":"عبد العزيز بن عبد الله بن باز","category":"fiqh","subcategories":["oracao"],"saudi":true},
-  "muslim-library-15797": {"titleAr":"افهم الإسلام والمسلمين","author":"Bilal Philips","authorAr":"بلال فيلبس","category":"introducao"},
-  "muslim-library-2525": {"titleAr":"التناقضات الموجودة في العهدين القديم والجديد","author":"Equipe Islam em Linha","authorAr":"فريق موقع إسلام إم لينها","category":"religioes-comparadas"},
-  "muslim-library-27251": {"titleAr":"صفة صلاة النبي من التكبير إلى التسليم","author":"Muhammad Nasiruddin Al-Albani","authorAr":"محمد ناصر الدين الألباني","category":"fiqh","subcategories":["oracao"]},
-  "muslim-library-35414": {"titleAr":"حقوق المرأة — منظور تاريخي","author":"Abdullah Bin Hadi Al-Qahtani","authorAr":"عبد الله بن هادي القحطاني","category":"mulher","saudi":true},
-  "muslim-library-25550": {"titleAr":"أسئلة وأجوبة عن الطهارة والصلاة والصيام","author":"Tarek Youssef Fawaz","authorAr":"طارق يوسف فواز","category":"fiqh","subcategories":["purificacao","oracao","jejum"]},
-  "muslim-library-15858": {"titleAr":"رفع مكانة المرأة في الإسلام","author":"Ali Al-Tamimi","authorAr":"علي التميمي","category":"mulher"},
-  "muslim-library-15788": {"titleAr":"الأصول التي لا يسع المسلم والمسلمة جهلها","author":"Muhammad ibn Abdul Wahhab","authorAr":"محمد بن عبد الوهاب","translator":"Rodrigo Abu Abdurrahman","translatorAr":"رودريغو أبو عبد الرحمن","category":"aqidah","subcategories":["tawhid"],"saudi":true},
-  "muslim-library-41459": {"titleAr":"دليل المسلم الجديد","author":"Fahd Salem Bahammam","authorAr":"فهد سالم بهمام","category":"novos-muculmanos"},
-  "muslim-library-15830": {"titleAr":"قصص المسلمين الجدد","author":"Equipe IslamReligion.com","authorAr":"فريق موقع دين الإسلام","category":"novos-muculmanos"},
-  "muslim-library-27248": {"titleAr":"هل كان عيسى مسيحيًا أم مسلمًا؟","author":"Abu Karim Al-Marakshy","authorAr":"أبو كريم المراكشي","category":"religioes-comparadas"},
-  "muslim-library-2523": {"titleAr":"عيسى نبي الإسلام","author":"Muhammad Ata Al-Raheem","authorAr":"محمد عطاء الرحيم","category":"religioes-comparadas"},
-  "muslim-library-2524": {"titleAr":"عيسى — رسالته ومعجزاته","author":"Muhammad Ata Al-Raheem","authorAr":"محمد عطاء الرحيم","category":"religioes-comparadas"},
-  "muslim-library-15855": {"titleAr":"محو الأمية في الإسلام","author":"Aisha Stacey","authorAr":"عائشة ستايسي","category":"historia"},
-  "muslim-library-46378": {"titleAr":"الدليل المفيد للمسلم الجديد","author":"Muhammad Al-Shahri","authorAr":"محمد الشهري","category":"novos-muculmanos"},
-  "muslim-library-2522": {"titleAr":"مريم في الإسلام","author":"M. Abdulsalam","authorAr":"إم. عبد السلام","category":"historias-profetas"},
-  "muslim-library-46657": {"titleAr":"حبي العظيم لعيسى قادني إلى الإسلام","author":"Simon Alfredo Caraballo","authorAr":"سيمون ألفريدو كارابالو","category":"religioes-comparadas"},
-  "muslim-library-2442": {"titleAr":"ألف سنة في اليوم والليلة","author":"Khaalid Al-Husaynaan","authorAr":"خالد الحصينان","category":"suplicas","subcategories":["adhkar"]},
-  "muslim-library-2521": {"titleAr":"اكتشافي المذهل للإسلام","author":"Equipe The Islamic Bulletin","authorAr":"فريق ذا إسلاميك بوليتن","category":"novos-muculmanos"},
-  "muslim-library-15881": {"titleAr":"القرآن والتطور الجنيني للإنسان","author":"Equipe IslamReligion.com","authorAr":"فريق موقع دين الإسلام","category":"esclarecimentos"},
-  "muslim-library-4448": {"titleAr":"الإكثار من العمل الصالح في آخر الحياة","author":"Sheikh Khaled Taky Eldin","authorAr":"الشيخ خالد تقي الدين","category":"espiritualidade"},
-  "muslim-library-4955": {"titleAr":"الطريق إلى السعادة","author":"E-Da’wah Committee (EDC)","authorAr":"لجنة الدعوة الإلكترونية","category":"espiritualidade"},
-  "muslim-library-2527": {"titleAr":"الطريق إلى القرآن","author":"Khurram Murad","authorAr":"خرم مراد","category":"alcorao","subcategories":["ciencias"]},
-  "muslim-library-15822": {"titleAr":"زواج النبي بعائشة للمفكرين واللاهوتيين والمنصفين","author":"Zakaria Osman Abbas","authorAr":"زكريا عثمان عباس","category":"sirah","subcategories":["vida-do-profeta"]},
-  "muslim-library-2444": {"titleAr":"مفهوم الله في الإسلام","author":"Equipe IslamReligion.com / iiie.net","authorAr":"فريق موقع دين الإسلام","category":"aqidah","subcategories":["tawhid"]},
-  "muslim-library-4446": {"titleAr":"المستقبل للإسلام","author":"Sheikh Khaled Taky Eldin","authorAr":"الشيخ خالد تقي الدين","category":"dawah"},
-  "muslim-library-2526": {"titleAr":"الإسلام في دائرة الضوء","author":"Hammudah Abdalati","authorAr":"حمودة عبد العاطي","category":"introducao"},
-  "muslim-library-4449": {"titleAr":"الإسلام والسيف","author":"Sheikh Khaled Taky Eldin","authorAr":"الشيخ خالد تقي الدين","category":"esclarecimentos"},
-  "muslim-library-15791": {"titleAr":"الإسلام هو...","author":"Pete Seda","authorAr":"بيت سيدا","translator":"M. Yiossuf M. Adamdy","translatorAr":"إم. يوسف إم. أدامدي","category":"introducao"},
-  "muslim-library-2515": {"titleAr":"كتاب الطهارة","author":"Muhammad ibn Jamil Zinu","authorAr":"محمد بن جميل زينو","translator":"Rodrigo Abu Abdurrahman","translatorAr":"رودريغو أبو عبد الرحمن","category":"fiqh","subcategories":["purificacao"],"saudi":true},
-  "muslim-library-15884": {"titleAr":"القرآن المعجز","author":"Gary Miller (Abdul-Ahad Omar)","authorAr":"غاري ميلر (عبد الأحد عمر)","category":"esclarecimentos"},
-  "muslim-library-4447": {"titleAr":"الاستعداد لشهر رمضان","author":"Sheikh Khaled Taky Eldin","authorAr":"الشيخ خالد تقي الدين","translator":"Samir El Hayek","translatorAr":"سمير الحايك","category":"fiqh","subcategories":["jejum"]},
-  "muslim-library-27479": {"titleAr":"ماذا يقول الإسلام عن الإرهاب؟","author":"Equipe Islamic Message","authorAr":"فريق الرسالة الإسلامية","category":"esclarecimentos"},
-  "muslim-library-15887": {"titleAr":"ما لا يسع المسلم جهله","author":"Abdullah Al-Mussleh e Salah Assawi","authorAr":"عبد الله المصلح وصلاح الصاوي","category":"introducao","saudi":true},
-  "muslim-library-4438": {"titleAr":"عودة المسيح عليه السلام","author":"Jeremy Boulter","authorAr":"جيريمي بولتر","category":"religioes-comparadas"},
-  "muslim-library-15800": {"titleAr":"صفات النبي محمد","author":"Muhammad ibn Jamil Zinu","authorAr":"محمد بن جميل زينو","category":"sirah","subcategories":["ensinamentos"],"saudi":true},
-  "muslim-library-15861": {"titleAr":"حقوق غير المسلمين في الإسلام","author":"Equipe IslamReligion.com","authorAr":"فريق موقع دين الإسلام","category":"introducao"},
-  "muslim-library-15841": {"titleAr":"الشهادتان — معناهما وما يستلزمانه","author":"Abdullah ibn Abdurrahman Al-Jibrin","authorAr":"عبد الله بن عبد الرحمن الجبرين","translator":"Luis Eduardo Chaves de Carvalho e Muhammad Isa García","translatorAr":"لويس إدواردو شافيس دي كارفاليو ومحمد عيسى غارسيا","category":"aqidah","subcategories":["tawhid"],"saudi":true},
-  "muslim-library-4439": {"titleAr":"هدي محمد في العبادات والمعاملات والأخلاق","author":"Dr. Ahmad Bin Uthman Al-Maziad","authorAr":"الدكتور أحمد بن عثمان المزيد","translator":"Letícia de Paula Gouvêa","translatorAr":"ليتيسيا دي باولا غوفيا","category":"sirah","subcategories":["ensinamentos"],"saudi":true},
-  "muslim-library-2520": {"titleAr":"المعجزات العلمية في القرآن والسنة","author":"Abdullah bin Abdulaziz Al-Mussleh","authorAr":"عبد الله بن عبد العزيز المصلح","category":"esclarecimentos","saudi":true},
-  "muslim-library-2517": {"titleAr":"صحابة النبي الكرام","author":"Abdullah Bin Muhammad Al-Mu’taz","authorAr":"عبد الله بن محمد المعتز","category":"companheiros","saudi":true},
-  "muslim-library-4437": {"titleAr":"أصول الإيمان في ضوء الكتاب والسنة","author":"Grupo de estudiosos do Ministério dos Assuntos Islâmicos da Arábia Saudita","authorAr":"مجموعة من العلماء بوزارة الشؤون الإسلامية بالمملكة العربية السعودية","translator":"Fádia Abdul Rahman","translatorAr":"فاديا عبد الرحمن","category":"aqidah","subcategories":["pilares-da-fe"],"saudi":true},
-  "muslim-library-46485": {"titleAr":"النبي محمد صلى الله عليه وسلم","author":"Muhammad Abdullah Salih Al-Suhaim","authorAr":"محمد عبد الله صالح السهيم","category":"sirah","subcategories":["vida-do-profeta"],"saudi":true},
-  "muslim-library-15865": {"titleAr":"من هو النبي محمد؟","author":"Aisha Stacey","authorAr":"عائشة ستايسي","category":"sirah","subcategories":["vida-do-profeta"]},
-  "muslim-library-15803": {"titleAr":"صور من حياة الصحابة","author":"Abdur Rahman Raafat Al-Basha","authorAr":"عبد الرحمن رأفت الباشا","translator":"Samir El Hayek","translatorAr":"سمير الحايك","category":"companheiros"},
-  "muslim-library-15844": {"titleAr":"التوحيد أول واجب","author":"Atumane Juma Braimo","authorAr":"عثمان جمعة إبراهيم","category":"aqidah","subcategories":["tawhid"]},
-  "muslim-library-2531": {"titleAr":"القرآن الكريم وترجمة معانيه إلى اللغة البرتغالية","author":"Complexo de Impressão do Alcorão do Rei Fahd","authorAr":"مجمع الملك فهد لطباعة المصحف الشريف","translator":"Helmi Nasr","translatorAr":"حلمي نصر","category":"alcorao","subcategories":["traducoes"],"saudi":true},
-  "muslim-library-4138": {"titleAr":"ترجمة معاني القرآن الكريم إلى اللغة البرتغالية","author":"Complexo de Impressão do Alcorão do Rei Fahd","authorAr":"مجمع الملك فهد لطباعة المصحف الشريف","translator":"Helmi Nasr","translatorAr":"حلمي نصر","category":"alcorao","subcategories":["traducoes"],"saudi":true},
-  "muslim-library-2530": {"titleAr":"دليل مصور موجز لفهم الإسلام","author":"I. A. Ibrahim","authorAr":"إي. إيه. إبراهيم","translator":"Maria Christina da S. Moreira","translatorAr":"ماريا كريستينا دا سيلفا موريرا","category":"introducao"},
-  "muslim-library-5919": {"titleAr":"دليل مصور موجز لفهم الإسلام","author":"I. A. Ibrahim","authorAr":"إي. إيه. إبراهيم","translator":"Maria Christina da S. Moreira","translatorAr":"ماريا كريستينا دا سيلفا موريرا","category":"introducao"},
-  "muslim-library-722": {"titleAr":"ملخص عن الإسلام","author":"Reitoria de Pesquisa Científica da Universidade Islâmica de Medina","authorAr":"عمادة البحث العلمي بالجامعة الإسلامية بالمدينة المنورة","category":"introducao","saudi":true},
-  "muslim-library-2845": {"titleAr":"تفسير العشر الأخير من القرآن الكريم","author":"Grupo de estudiosos","authorAr":"مجموعة من العلماء","category":"alcorao","subcategories":["tafsir"],"saudi":true},
-  "muslim-library-2443": {"titleAr":"رسالة واحدة فقط","author":"Naji Ibrahim Arfaj","authorAr":"ناجي بن إبراهيم أرفاج","category":"introducao"},
-  "muslim-library-24936": {"titleAr":"رسالة واحدة فقط","author":"Naji Ibrahim Arfaj","authorAr":"ناجي بن إبراهيم أرفاج","category":"introducao"},
-  "muslim-library-27254": {"titleAr":"رسالة واحدة فقط!","author":"Naji Ibrahim Arfaj","authorAr":"ناجي بن إبراهيم أرفاج","category":"introducao"},
-  "muslim-library-15833": {"titleAr":"الحياة بعد الموت","author":"Equipe IslamReligion.com / iiie.net","authorAr":"فريق موقع دين الإسلام","category":"aqidah","subcategories":["vida-apos-morte"]},
-  "muslim-library-15852": {"titleAr":"هل اكتشفتِ جمالك الحقيقي؟","author":"Naji Ibrahim Arfaj","authorAr":"ناجي بن إبراهيم أرفاج","category":"mulher"},
-  "muslim-library-2528": {"titleAr":"أنت تسأل والقرآن يجيب","author":"Muhammad Yahia Al-Tum","authorAr":"محمد بن يحيى التوم","category":"alcorao","subcategories":["ciencias"]}
+  "muslim-library-2518": {
+    "titleAr": "الأربعون حديثًا",
+    "author": "Abu Zakaria Yahya ibn Sharaf al-Nawawi",
+    "authorAr": "أبو زكريا يحيى بن شرف النووي",
+    "translator": "Rodrigo Abu Abdurrahman",
+    "translatorAr": "رودريغو أبو عبد الرحمن",
+    "category": "hadith",
+    "subcategories": [
+      "quarenta"
+    ]
+  },
+  "muslim-library-2519": {
+    "titleAr": "رياض الصالحين — الجزء الأول",
+    "author": "Imam Abu Zakaria Yahya ibn Sharaf al-Nawawi",
+    "authorAr": "الإمام أبو زكريا يحيى بن شرف النووي",
+    "translator": "Samir El Hayek",
+    "translatorAr": "سمير الحايك",
+    "category": "hadith",
+    "subcategories": [
+      "coletaneas"
+    ]
+  },
+  "muslim-library-2447": {
+    "titleAr": "الدين الحق",
+    "author": "Abu Ameenah Bilal Philips",
+    "authorAr": "أبو أمينة بلال فيلبس",
+    "category": "introducao"
+  },
+  "muslim-library-4441": {
+    "titleAr": "دليل المسلم الجديد",
+    "author": "Jamaal Zarabozo",
+    "authorAr": "جمال زارابوزو",
+    "translator": "Letícia Gouvêa e Regina Márcia Oliveira de Faria",
+    "translatorAr": "ليتيسيا غوفيا وريجينا مارسيا أوليفيرا دي فاريا",
+    "category": "novos-muculmanos"
+  },
+  "muslim-library-4442": {
+    "titleAr": "حصن المسلم",
+    "author": "Sa’id ibn Ali ibn Wahf Al-Qahtani",
+    "authorAr": "سعيد بن علي بن وهف القحطاني",
+    "translator": "Sheikh Ali Muhammad Abduni e Dr. Luís Emílio Bolsoni",
+    "translatorAr": "الشيخ علي محمد عبدوني والدكتور لويس إميليو بولسوني",
+    "category": "suplicas",
+    "subcategories": [
+      "adhkar"
+    ],
+    "saudi": true
+  },
+  "muslim-library-2446": {
+    "titleAr": "محمد رسول الله",
+    "author": "Abdurrahman bin Abdul Karim Al-Sheha",
+    "authorAr": "عبد الرحمن بن عبد الكريم الشيخة",
+    "translator": "Muhammad Isa García",
+    "translatorAr": "محمد عيسى غارسيا",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": true
+  },
+  "muslim-library-2516": {
+    "titleAr": "الصلاة في الإسلام",
+    "author": "Sheikh Taleb Hussein Al-Khazraji",
+    "authorAr": "الشيخ طالب حسين الخزرجي",
+    "category": "fiqh",
+    "subcategories": [
+      "oracao"
+    ]
+  },
+  "muslim-library-4445": {
+    "titleAr": "كيف اعتنقت الإسلام؟",
+    "author": "Laura (Aishah) Andrés Rossi Gougeon",
+    "authorAr": "لورا (عائشة) أندريس روسي غوغيون",
+    "category": "novos-muculmanos"
+  },
+  "muslim-library-24926": {
+    "titleAr": "١٠١ تناقض في الكتاب المقدس",
+    "author": "Shabir Ally",
+    "authorAr": "شبير علي",
+    "category": "religioes-comparadas"
+  },
+  "muslim-library-2529": {
+    "titleAr": "٣٣ درسًا من سورة يوسف",
+    "author": "Abdur Rahman ibn Nasir Al-Sa’di",
+    "authorAr": "عبد الرحمن بن ناصر السعدي",
+    "category": "alcorao",
+    "subcategories": [
+      "tafsir"
+    ],
+    "saudi": true
+  },
+  "muslim-library-15827": {
+    "titleAr": "البحث عن السلام الداخلي",
+    "author": "Bilal Philips",
+    "authorAr": "بلال فيلبس",
+    "category": "espiritualidade"
+  },
+  "muslim-library-15794": {
+    "titleAr": "عقيدة أهل السنة والجماعة",
+    "author": "Muhammad ibn Saleh Al-Uthaimin",
+    "authorAr": "محمد بن صالح العثيمين",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "muslim-library-4450": {
+    "titleAr": "الأزمة المالية الحالية",
+    "author": "Sheikh Khaled Taky Eldin",
+    "authorAr": "الشيخ خالد تقي الدين",
+    "translator": "Samir El Hayek",
+    "translatorAr": "سمير الحايك",
+    "category": "fiqh",
+    "subcategories": [
+      "transacoes"
+    ]
+  },
+  "muslim-library-2441": {
+    "titleAr": "هل عقيدة التثليث إلهية حقًا؟",
+    "author": "M. A. C. Cave",
+    "authorAr": "إم. إيه. سي. كيف",
+    "translator": "R. S. Reinboldt",
+    "translatorAr": "آر. إس. راينبولدت",
+    "category": "religioes-comparadas"
+  },
+  "muslim-library-4444": {
+    "titleAr": "مدرسة قيام الليل",
+    "author": "Sheikh Khaled Taky Eldin",
+    "authorAr": "الشيخ خالد تقي الدين",
+    "category": "fiqh",
+    "subcategories": [
+      "oracao"
+    ]
+  },
+  "muslim-library-4451": {
+    "titleAr": "إنفلونزا الخنازير",
+    "author": "Sheikh Khaled Taky Eldin",
+    "authorAr": "الشيخ خالد تقي الدين",
+    "category": "fiqh",
+    "subcategories": [
+      "alimentacao"
+    ]
+  },
+  "muslim-library-4443": {
+    "titleAr": "ميراث المرأة",
+    "author": "Sheikh Khaled Taky Eldin",
+    "authorAr": "الشيخ خالد تقي الدين",
+    "category": "fiqh",
+    "subcategories": [
+      "transacoes"
+    ]
+  },
+  "muslim-library-15890": {
+    "titleAr": "خير الزاد إلى يوم المعاد",
+    "author": "Hakam ibn Adil Zummo Al-Aqily",
+    "authorAr": "حكم بن عادل زمو العقيلي",
+    "category": "espiritualidade"
+  },
+  "muslim-library-4440": {
+    "titleAr": "رسالة الإسلام",
+    "author": "Dr. Abdurrahman bin Abdul Karim Al-Sheha",
+    "authorAr": "الدكتور عبد الرحمن بن عبد الكريم الشيخة",
+    "translator": "Ninevah Barreiros",
+    "translatorAr": "نينيفا باريروس",
+    "category": "introducao",
+    "saudi": true
+  },
+  "muslim-library-15838": {
+    "titleAr": "الوسطية وأثرها في حياة المسلمين",
+    "author": "Salih ibn Abdulaziz Al-Sheikh",
+    "authorAr": "صالح بن عبد العزيز آل الشيخ",
+    "translator": "Luis Eduardo Chaves de Carvalho e Muhammad Isa García",
+    "translatorAr": "لويس إدواردو شافيس دي كارفاليو ومحمد عيسى غارسيا",
+    "category": "etica",
+    "saudi": true
+  },
+  "muslim-library-5472": {
+    "titleAr": "المرأة في الإسلام",
+    "author": "Sheikh Aminuddin Muhammad Ibrahim",
+    "authorAr": "الشيخ أمين الدين محمد إبراهيم",
+    "category": "mulher"
+  },
+  "muslim-library-723": {
+    "titleAr": "أذكار المسلم اليومية",
+    "author": "Gazi ibn Ali Sultan Dagistani",
+    "authorAr": "غازي بن علي سلطان داغستاني",
+    "category": "suplicas",
+    "subcategories": [
+      "adhkar"
+    ]
+  },
+  "muslim-library-35422": {
+    "titleAr": "عالمية الإسلام",
+    "author": "Abdullah Bin Hadi Al-Qahtani",
+    "authorAr": "عبد الله بن هادي القحطاني",
+    "category": "introducao",
+    "saudi": true
+  },
+  "muslim-library-39310": {
+    "titleAr": "الرسالة الحقيقية لعيسى المسيح في القرآن والإنجيل",
+    "author": "Faten Sabri",
+    "authorAr": "فاتن صبري",
+    "category": "religioes-comparadas"
+  },
+  "muslim-library-15878": {
+    "titleAr": "الإسراء والمعراج",
+    "author": "Aisha Stacey",
+    "authorAr": "عائشة ستايسي",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ]
+  },
+  "muslim-library-24931": {
+    "titleAr": "منظور الإسلام عن الجنس",
+    "author": "Dr. Abdurrahman bin Abdul Karim Al-Sheha",
+    "authorAr": "الدكتور عبد الرحمن بن عبد الكريم الشيخة",
+    "category": "familia",
+    "saudi": true
+  },
+  "muslim-library-15849": {
+    "titleAr": "اللاأدرية",
+    "author": "Laurence B. Brown, MD",
+    "authorAr": "لورانس بي. براون",
+    "category": "esclarecimentos"
+  },
+  "muslim-library-15806": {
+    "titleAr": "عرض عام لدين الإسلام",
+    "author": "Ali Al-Tantawi",
+    "authorAr": "علي الطنطاوي",
+    "category": "introducao"
+  },
+  "muslim-library-4452": {
+    "titleAr": "أسباب الخشية من الله",
+    "author": "Sheikh Khaled Taky Eldin",
+    "authorAr": "الشيخ خالد تقي الدين",
+    "category": "espiritualidade"
+  },
+  "muslim-library-2445": {
+    "titleAr": "كيف كان إبراهيم وموسى وعيسى ومحمد يصلون؟",
+    "author": "Abu Karim Al-Marakshy",
+    "authorAr": "أبو كريم المراكشي",
+    "category": "religioes-comparadas"
+  },
+  "muslim-library-15836": {
+    "titleAr": "كيفية الصلاة وفق سنة النبي محمد",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "fiqh",
+    "subcategories": [
+      "oracao"
+    ],
+    "saudi": true
+  },
+  "muslim-library-15797": {
+    "titleAr": "افهم الإسلام والمسلمين",
+    "author": "Bilal Philips",
+    "authorAr": "بلال فيلبس",
+    "category": "introducao"
+  },
+  "muslim-library-2525": {
+    "titleAr": "التناقضات الموجودة في العهدين القديم والجديد",
+    "author": "Equipe Islam em Linha",
+    "authorAr": "فريق موقع إسلام إم لينها",
+    "category": "religioes-comparadas"
+  },
+  "muslim-library-27251": {
+    "titleAr": "صفة صلاة النبي من التكبير إلى التسليم",
+    "author": "Muhammad Nasiruddin Al-Albani",
+    "authorAr": "محمد ناصر الدين الألباني",
+    "category": "fiqh",
+    "subcategories": [
+      "oracao"
+    ]
+  },
+  "muslim-library-35414": {
+    "titleAr": "حقوق المرأة — منظور تاريخي",
+    "author": "Abdullah Bin Hadi Al-Qahtani",
+    "authorAr": "عبد الله بن هادي القحطاني",
+    "category": "mulher",
+    "saudi": true
+  },
+  "muslim-library-25550": {
+    "titleAr": "أسئلة وأجوبة عن الطهارة والصلاة والصيام",
+    "author": "Tarek Youssef Fawaz",
+    "authorAr": "طارق يوسف فواز",
+    "category": "fiqh",
+    "subcategories": [
+      "purificacao",
+      "oracao",
+      "jejum"
+    ]
+  },
+  "muslim-library-15858": {
+    "titleAr": "رفع مكانة المرأة في الإسلام",
+    "author": "Ali Al-Tamimi",
+    "authorAr": "علي التميمي",
+    "category": "mulher"
+  },
+  "muslim-library-15788": {
+    "titleAr": "الأصول التي لا يسع المسلم والمسلمة جهلها",
+    "author": "Muhammad ibn Abdul Wahhab",
+    "authorAr": "محمد بن عبد الوهاب",
+    "translator": "Rodrigo Abu Abdurrahman",
+    "translatorAr": "رودريغو أبو عبد الرحمن",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "muslim-library-41459": {
+    "titleAr": "دليل المسلم الجديد",
+    "author": "Fahd Salem Bahammam",
+    "authorAr": "فهد سالم بهمام",
+    "category": "novos-muculmanos"
+  },
+  "muslim-library-15830": {
+    "titleAr": "قصص المسلمين الجدد",
+    "author": "Equipe IslamReligion.com",
+    "authorAr": "فريق موقع دين الإسلام",
+    "category": "novos-muculmanos"
+  },
+  "muslim-library-27248": {
+    "titleAr": "هل كان عيسى مسيحيًا أم مسلمًا؟",
+    "author": "Abu Karim Al-Marakshy",
+    "authorAr": "أبو كريم المراكشي",
+    "category": "religioes-comparadas"
+  },
+  "muslim-library-2523": {
+    "titleAr": "عيسى نبي الإسلام",
+    "author": "Muhammad Ata Al-Raheem",
+    "authorAr": "محمد عطاء الرحيم",
+    "category": "religioes-comparadas"
+  },
+  "muslim-library-2524": {
+    "titleAr": "عيسى — رسالته ومعجزاته",
+    "author": "Muhammad Ata Al-Raheem",
+    "authorAr": "محمد عطاء الرحيم",
+    "category": "religioes-comparadas"
+  },
+  "muslim-library-15855": {
+    "titleAr": "محو الأمية في الإسلام",
+    "author": "Aisha Stacey",
+    "authorAr": "عائشة ستايسي",
+    "category": "historia"
+  },
+  "muslim-library-46378": {
+    "titleAr": "الدليل المفيد للمسلم الجديد",
+    "author": "Muhammad Al-Shahri",
+    "authorAr": "محمد الشهري",
+    "category": "novos-muculmanos"
+  },
+  "muslim-library-2522": {
+    "titleAr": "مريم في الإسلام",
+    "author": "M. Abdulsalam",
+    "authorAr": "إم. عبد السلام",
+    "category": "historias-profetas"
+  },
+  "muslim-library-46657": {
+    "titleAr": "حبي العظيم لعيسى قادني إلى الإسلام",
+    "author": "Simon Alfredo Caraballo",
+    "authorAr": "سيمون ألفريدو كارابالو",
+    "category": "religioes-comparadas"
+  },
+  "muslim-library-2442": {
+    "titleAr": "ألف سنة في اليوم والليلة",
+    "author": "Khaalid Al-Husaynaan",
+    "authorAr": "خالد الحصينان",
+    "category": "suplicas",
+    "subcategories": [
+      "adhkar"
+    ]
+  },
+  "muslim-library-2521": {
+    "titleAr": "اكتشافي المذهل للإسلام",
+    "author": "Equipe The Islamic Bulletin",
+    "authorAr": "فريق ذا إسلاميك بوليتن",
+    "category": "novos-muculmanos"
+  },
+  "muslim-library-15881": {
+    "titleAr": "القرآن والتطور الجنيني للإنسان",
+    "author": "Equipe IslamReligion.com",
+    "authorAr": "فريق موقع دين الإسلام",
+    "category": "esclarecimentos"
+  },
+  "muslim-library-4448": {
+    "titleAr": "الإكثار من العمل الصالح في آخر الحياة",
+    "author": "Sheikh Khaled Taky Eldin",
+    "authorAr": "الشيخ خالد تقي الدين",
+    "category": "espiritualidade"
+  },
+  "muslim-library-4955": {
+    "titleAr": "الطريق إلى السعادة",
+    "author": "E-Da’wah Committee (EDC)",
+    "authorAr": "لجنة الدعوة الإلكترونية",
+    "category": "espiritualidade"
+  },
+  "muslim-library-2527": {
+    "titleAr": "الطريق إلى القرآن",
+    "author": "Khurram Murad",
+    "authorAr": "خرم مراد",
+    "category": "alcorao",
+    "subcategories": [
+      "ciencias"
+    ]
+  },
+  "muslim-library-15822": {
+    "titleAr": "زواج النبي بعائشة للمفكرين واللاهوتيين والمنصفين",
+    "author": "Zakaria Osman Abbas",
+    "authorAr": "زكريا عثمان عباس",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ]
+  },
+  "muslim-library-2444": {
+    "titleAr": "مفهوم الله في الإسلام",
+    "author": "Equipe IslamReligion.com / iiie.net",
+    "authorAr": "فريق موقع دين الإسلام",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ]
+  },
+  "muslim-library-4446": {
+    "titleAr": "المستقبل للإسلام",
+    "author": "Sheikh Khaled Taky Eldin",
+    "authorAr": "الشيخ خالد تقي الدين",
+    "category": "dawah"
+  },
+  "muslim-library-2526": {
+    "titleAr": "الإسلام في دائرة الضوء",
+    "author": "Hammudah Abdalati",
+    "authorAr": "حمودة عبد العاطي",
+    "category": "introducao"
+  },
+  "muslim-library-4449": {
+    "titleAr": "الإسلام والسيف",
+    "author": "Sheikh Khaled Taky Eldin",
+    "authorAr": "الشيخ خالد تقي الدين",
+    "category": "esclarecimentos"
+  },
+  "muslim-library-15791": {
+    "titleAr": "الإسلام هو...",
+    "author": "Pete Seda",
+    "authorAr": "بيت سيدا",
+    "translator": "M. Yiossuf M. Adamdy",
+    "translatorAr": "إم. يوسف إم. أدامدي",
+    "category": "introducao"
+  },
+  "muslim-library-2515": {
+    "titleAr": "كتاب الطهارة",
+    "author": "Muhammad ibn Jamil Zinu",
+    "authorAr": "محمد بن جميل زينو",
+    "translator": "Rodrigo Abu Abdurrahman",
+    "translatorAr": "رودريغو أبو عبد الرحمن",
+    "category": "fiqh",
+    "subcategories": [
+      "purificacao"
+    ],
+    "saudi": true
+  },
+  "muslim-library-15884": {
+    "titleAr": "القرآن المعجز",
+    "author": "Gary Miller (Abdul-Ahad Omar)",
+    "authorAr": "غاري ميلر (عبد الأحد عمر)",
+    "category": "esclarecimentos"
+  },
+  "muslim-library-4447": {
+    "titleAr": "الاستعداد لشهر رمضان",
+    "author": "Sheikh Khaled Taky Eldin",
+    "authorAr": "الشيخ خالد تقي الدين",
+    "translator": "Samir El Hayek",
+    "translatorAr": "سمير الحايك",
+    "category": "fiqh",
+    "subcategories": [
+      "jejum"
+    ]
+  },
+  "muslim-library-27479": {
+    "titleAr": "ماذا يقول الإسلام عن الإرهاب؟",
+    "author": "Equipe Islamic Message",
+    "authorAr": "فريق الرسالة الإسلامية",
+    "category": "esclarecimentos"
+  },
+  "muslim-library-15887": {
+    "titleAr": "ما لا يسع المسلم جهله",
+    "author": "Abdullah Al-Mussleh e Salah Assawi",
+    "authorAr": "عبد الله المصلح وصلاح الصاوي",
+    "category": "introducao",
+    "saudi": true
+  },
+  "muslim-library-4438": {
+    "titleAr": "عودة المسيح عليه السلام",
+    "author": "Jeremy Boulter",
+    "authorAr": "جيريمي بولتر",
+    "category": "religioes-comparadas"
+  },
+  "muslim-library-15800": {
+    "titleAr": "صفات النبي محمد",
+    "author": "Muhammad ibn Jamil Zinu",
+    "authorAr": "محمد بن جميل زينو",
+    "category": "sirah",
+    "subcategories": [
+      "ensinamentos"
+    ],
+    "saudi": true
+  },
+  "muslim-library-15861": {
+    "titleAr": "حقوق غير المسلمين في الإسلام",
+    "author": "Equipe IslamReligion.com",
+    "authorAr": "فريق موقع دين الإسلام",
+    "category": "introducao"
+  },
+  "muslim-library-15841": {
+    "titleAr": "الشهادتان — معناهما وما يستلزمانه",
+    "author": "Abdullah ibn Abdurrahman Al-Jibrin",
+    "authorAr": "عبد الله بن عبد الرحمن الجبرين",
+    "translator": "Luis Eduardo Chaves de Carvalho e Muhammad Isa García",
+    "translatorAr": "لويس إدواردو شافيس دي كارفاليو ومحمد عيسى غارسيا",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "muslim-library-4439": {
+    "titleAr": "هدي محمد في العبادات والمعاملات والأخلاق",
+    "author": "Dr. Ahmad Bin Uthman Al-Maziad",
+    "authorAr": "الدكتور أحمد بن عثمان المزيد",
+    "translator": "Letícia de Paula Gouvêa",
+    "translatorAr": "ليتيسيا دي باولا غوفيا",
+    "category": "sirah",
+    "subcategories": [
+      "ensinamentos"
+    ],
+    "saudi": true
+  },
+  "muslim-library-2520": {
+    "titleAr": "المعجزات العلمية في القرآن والسنة",
+    "author": "Abdullah bin Abdulaziz Al-Mussleh",
+    "authorAr": "عبد الله بن عبد العزيز المصلح",
+    "category": "esclarecimentos",
+    "saudi": true
+  },
+  "muslim-library-2517": {
+    "titleAr": "صحابة النبي الكرام",
+    "author": "Abdullah Bin Muhammad Al-Mu’taz",
+    "authorAr": "عبد الله بن محمد المعتز",
+    "category": "companheiros",
+    "saudi": true
+  },
+  "muslim-library-4437": {
+    "titleAr": "أصول الإيمان في ضوء الكتاب والسنة",
+    "author": "Grupo de estudiosos do Ministério dos Assuntos Islâmicos da Arábia Saudita",
+    "authorAr": "مجموعة من العلماء بوزارة الشؤون الإسلامية بالمملكة العربية السعودية",
+    "translator": "Fádia Abdul Rahman",
+    "translatorAr": "فاديا عبد الرحمن",
+    "category": "aqidah",
+    "subcategories": [
+      "pilares-da-fe"
+    ],
+    "saudi": true
+  },
+  "muslim-library-46485": {
+    "titleAr": "النبي محمد صلى الله عليه وسلم",
+    "author": "Muhammad Abdullah Salih Al-Suhaim",
+    "authorAr": "محمد عبد الله صالح السهيم",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": true
+  },
+  "muslim-library-15865": {
+    "titleAr": "من هو النبي محمد؟",
+    "author": "Aisha Stacey",
+    "authorAr": "عائشة ستايسي",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ]
+  },
+  "muslim-library-15803": {
+    "titleAr": "صور من حياة الصحابة",
+    "author": "Abdur Rahman Raafat Al-Basha",
+    "authorAr": "عبد الرحمن رأفت الباشا",
+    "translator": "Samir El Hayek",
+    "translatorAr": "سمير الحايك",
+    "category": "companheiros"
+  },
+  "muslim-library-15844": {
+    "titleAr": "التوحيد أول واجب",
+    "author": "Atumane Juma Braimo",
+    "authorAr": "عثمان جمعة إبراهيم",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ]
+  },
+  "muslim-library-2531": {
+    "titleAr": "القرآن الكريم وترجمة معانيه إلى اللغة البرتغالية",
+    "author": "Complexo de Impressão do Alcorão do Rei Fahd",
+    "authorAr": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "translator": "Helmi Nasr",
+    "translatorAr": "حلمي نصر",
+    "category": "alcorao",
+    "subcategories": [
+      "traducoes"
+    ],
+    "saudi": true
+  },
+  "muslim-library-4138": {
+    "titleAr": "ترجمة معاني القرآن الكريم إلى اللغة البرتغالية",
+    "author": "Complexo de Impressão do Alcorão do Rei Fahd",
+    "authorAr": "مجمع الملك فهد لطباعة المصحف الشريف",
+    "translator": "Helmi Nasr",
+    "translatorAr": "حلمي نصر",
+    "category": "alcorao",
+    "subcategories": [
+      "traducoes"
+    ],
+    "saudi": true
+  },
+  "muslim-library-2530": {
+    "titleAr": "دليل مصور موجز لفهم الإسلام",
+    "author": "I. A. Ibrahim",
+    "authorAr": "إي. إيه. إبراهيم",
+    "translator": "Maria Christina da S. Moreira",
+    "translatorAr": "ماريا كريستينا دا سيلفا موريرا",
+    "category": "introducao"
+  },
+  "muslim-library-5919": {
+    "titleAr": "دليل مصور موجز لفهم الإسلام",
+    "author": "I. A. Ibrahim",
+    "authorAr": "إي. إيه. إبراهيم",
+    "translator": "Maria Christina da S. Moreira",
+    "translatorAr": "ماريا كريستينا دا سيلفا موريرا",
+    "category": "introducao"
+  },
+  "muslim-library-722": {
+    "titleAr": "ملخص عن الإسلام",
+    "author": "Reitoria de Pesquisa Científica da Universidade Islâmica de Medina",
+    "authorAr": "عمادة البحث العلمي بالجامعة الإسلامية بالمدينة المنورة",
+    "category": "introducao",
+    "saudi": true
+  },
+  "muslim-library-2845": {
+    "titleAr": "تفسير العشر الأخير من القرآن الكريم",
+    "author": "Grupo de estudiosos",
+    "authorAr": "مجموعة من العلماء",
+    "category": "alcorao",
+    "subcategories": [
+      "tafsir"
+    ],
+    "saudi": true
+  },
+  "muslim-library-2443": {
+    "titleAr": "رسالة واحدة فقط",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم أرفاج",
+    "category": "introducao"
+  },
+  "muslim-library-24936": {
+    "titleAr": "رسالة واحدة فقط",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم أرفاج",
+    "category": "introducao"
+  },
+  "muslim-library-27254": {
+    "titleAr": "رسالة واحدة فقط!",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم أرفاج",
+    "category": "introducao"
+  },
+  "muslim-library-15833": {
+    "titleAr": "الحياة بعد الموت",
+    "author": "Equipe IslamReligion.com / iiie.net",
+    "authorAr": "فريق موقع دين الإسلام",
+    "category": "aqidah",
+    "subcategories": [
+      "vida-apos-morte"
+    ]
+  },
+  "muslim-library-15852": {
+    "titleAr": "هل اكتشفتِ جمالك الحقيقي؟",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم أرفاج",
+    "category": "mulher"
+  },
+  "muslim-library-2528": {
+    "titleAr": "أنت تسأل والقرآن يجيب",
+    "author": "Muhammad Yahia Al-Tum",
+    "authorAr": "محمد بن يحيى التوم",
+    "category": "alcorao",
+    "subcategories": [
+      "ciencias"
+    ]
+  },
+  "islamhouse-2836937": {
+    "titleAr": "وجوب العمل بسنة الرسول صلى الله عليه وسلم وكفر من أنكرها",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "hadith",
+    "subcategories": [
+      "coletaneas"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2836145": {
+    "titleAr": "نبذة في العقيدة الإسلامية [ شرح أصول الإيمان ]",
+    "author": "Muhammad ibn Saleh Al-Uthaimin",
+    "authorAr": "محمد بن صالح العثيمين",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2831569": {
+    "titleAr": "الإسلام - نبذة موجزة عن الإسلام كما جاء في القرآن الكريم والسنة النبوية - (نسخة مشتملة على الأدلة من القرآن الكريم والسنة النبوية)",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات و جمعية الدعوة والإرشاد وتوعية الجاليات بالربوة",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2830580": {
+    "titleAr": "ثلاثة الأصول وأدلتها",
+    "author": "Muhammad ibn Abdul Wahhab",
+    "authorAr": "محمد بن عبد الوهاب",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2830273": {
+    "titleAr": "شرح متن الدروس المهمة لعامة الأمة",
+    "author": "Haitham bin Muhammad Sarhan",
+    "authorAr": "هيثم بن محمد سرحان",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2820845": {
+    "titleAr": "عقيدة التوحيد",
+    "author": "Salih bin Fawzan Al-Fawzan",
+    "authorAr": "صالح بن فوزان الفوزان",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2804245": {
+    "titleAr": "الإبداع في كمال الشرع وخطر الابتداع",
+    "author": "Muhammad ibn Saleh Al-Uthaimin",
+    "authorAr": "محمد بن صالح العثيمين",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2804241": {
+    "titleAr": "يوم في بيت الرسول صلى الله عليه وسلم",
+    "author": "Abdul Malik Al-Qasim",
+    "authorAr": "عبد الملك القاسم",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2797160": {
+    "titleAr": "الدروس المهمة لعامة الأمة",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2846639": {
+    "titleAr": "المختصر المفيد للمسلم",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2846585": {
+    "titleAr": "رسالة في الدماء الطبيعية للنساء",
+    "author": "Muhammad ibn Saleh Al-Uthaimin",
+    "authorAr": "محمد بن صالح العثيمين",
+    "category": "fiqh",
+    "subcategories": [
+      "purificacao"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2846591": {
+    "titleAr": "رسالتان موجزتان في الزكاة والصيام",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "fiqh",
+    "subcategories": [
+      "zakat"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2846592": {
+    "titleAr": "فضائل وآداب المسجد النبوي وأحكام زيارة قبر النبي ﷺ وقبري صاحبيه",
+    "author": "Comitê científico da Presidência de Assuntos Religiosos das Duas Mesquitas Sagradas",
+    "authorAr": "اللجنة العلمية برئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي و موقع رسالة الحرمين risala.prh.gov.sa",
+    "category": "fiqh",
+    "subcategories": [
+      "hajj-umrah"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2846593": {
+    "titleAr": "من خلق الكون؟ ومن خلقني؟ ولماذا؟",
+    "author": "Comitê científico da Presidência de Assuntos Religiosos das Duas Mesquitas Sagradas",
+    "authorAr": "اللجنة العلمية برئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي و موقع رسالة الحرمين risala.prh.gov.sa",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2846594": {
+    "titleAr": "الدروس المهمة لعامة الأمة",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2846597": {
+    "titleAr": "حراسة التوحيد",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2846598": {
+    "titleAr": "العقيدة الصحيحة وما يضادها",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2846599": {
+    "titleAr": "إقامة البراهين على حكم من استغاث بغير الله",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2846600": {
+    "titleAr": "التحذير من البدع",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2846601": {
+    "titleAr": "حكم السحر والكهانة وما يتعلق بها",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2846602": {
+    "titleAr": "التحذير من بناء المساجد على القبور",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2846603": {
+    "titleAr": "دفن الموتى في المساجد",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2846604": {
+    "titleAr": "بيان كفر وضلال من زعم أنه يجوز لأحد الخروج عن شريعة محمد ﷺ",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2844256": {
+    "titleAr": "أنا مسلم",
+    "author": "Comitê científico da Presidência de Assuntos Religiosos das Duas Mesquitas Sagradas",
+    "authorAr": "اللجنة العلمية برئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي و موقع رسالة الحرمين risala.prh.gov.sa",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2843581": {
+    "titleAr": "منهج المعرفين بالإسلام من المسلمين الجدد",
+    "author": "Associação Waqt Al-Hiwar para Dawah Eletrônica",
+    "authorAr": "جمعية وقت الحوار للدعوة الإلكترونية",
+    "category": "dawah",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2842852": {
+    "titleAr": "الإسلام دين رسل الله",
+    "author": "Comitê científico da Presidência de Assuntos Religiosos das Duas Mesquitas Sagradas",
+    "authorAr": "اللجنة العلمية برئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي و موقع رسالة الحرمين risala.prh.gov.sa",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2842555": {
+    "titleAr": "الوسائل المفيدة للحياة السعيدة",
+    "author": "Abdur Rahman ibn Nasir Al-Sa’di",
+    "authorAr": "عبد الرحمن بن ناصر السعدي",
+    "category": "espiritualidade",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2838045": {
+    "titleAr": "كتاب التوحيد [صالح الفوزان]",
+    "author": "Salih bin Fawzan Al-Fawzan",
+    "authorAr": "صالح بن فوزان الفوزان",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2837180": {
+    "titleAr": "ستون سؤالاً في أحكام الحيض والنفاس",
+    "author": "Muhammad ibn Saleh Al-Uthaimin",
+    "authorAr": "محمد بن صالح العثيمين",
+    "category": "fiqh",
+    "subcategories": [
+      "purificacao"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2836183": {
+    "titleAr": "القواعد الأربع",
+    "author": "Muhammad ibn Abdul Wahhab",
+    "authorAr": "محمد بن عبد الوهاب",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2836049": {
+    "titleAr": "الإسلام والإلحاد وجها لوجه",
+    "author": "Haitham Tal’at",
+    "authorAr": "هيثم طلعت",
+    "category": "esclarecimentos",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2835715": {
+    "titleAr": "الهندوسية في ميزان تعاليمها الأصلية والعقل والفطرة السليمة",
+    "author": "Haitham Tal’at",
+    "authorAr": "هيثم طلعت",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2831036": {
+    "titleAr": "هل المسيح رب؟",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2830434": {
+    "titleAr": "مائة تغريدة تعريفية عن الإسلام",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم العرفج",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2829977": {
+    "titleAr": "عطر المجالس: دروس قصيرة فيما لا ينبغي للمسلم جهله",
+    "author": "Turki Bin Ibrahim Al-Khanizani",
+    "authorAr": "تركي بن إبراهيم الخنيزان",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2829865": {
+    "titleAr": "سنن النبي صلى الله عليه وسلم وأذكاره اليومية",
+    "author": "Dr. Abdullah Ibn Hamoud Al Furaih",
+    "authorAr": "عبد الله بن حمود الفريح",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2829012": {
+    "titleAr": "الإسلام للجميع (كتيب تفاعلي)",
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2828421": {
+    "titleAr": "دين آدم وحواء",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم العرفج",
+    "category": "historias-profetas",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2818915": {
+    "titleAr": "رسالة في الفقه الميسر",
+    "author": "Saleh bin Ganim Al-Sadlan",
+    "authorAr": "صالح بن غانم السدلان",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2812401": {
+    "titleAr": "الفقه الميسر في ضوء الكتاب والسنة",
+    "author": "Grupo de estudiosos",
+    "authorAr": "مجموعة من العلماء",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2806153": {
+    "titleAr": "التحقيق والإيضاح لكثير من مسائل الحج والعمرة والزيارة",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "fiqh",
+    "subcategories": [
+      "hajj-umrah"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2799216": {
+    "titleAr": "الإسلام دين كامل",
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2794972": {
+    "titleAr": "معنى كلمة لا إله إلا الله ومقتضاها وآثارها في المجتع والفرد",
+    "author": "Salih bin Fawzan Al-Fawzan",
+    "authorAr": "صالح بن فوزان الفوزان",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2793673": {
+    "titleAr": "المختصر في العبادات",
+    "author": "Khalid ibn Ali Al-Mushayqih",
+    "authorAr": "خالد بن علي المشيقح",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2783387": {
+    "titleAr": "تنبيهات على أحكام تختص بالمؤمنات",
+    "author": "Salih bin Fawzan Al-Fawzan",
+    "authorAr": "صالح بن فوزان الفوزان",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2847019": {
+    "titleAr": "الإله في النصرانية_ما طبيعته؟",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم العرفج",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2847017": {
+    "titleAr": "الأربعون الولدانية",
+    "author": "Mohammad bin Sulaiman bin Abdullah Almohanna",
+    "authorAr": "محمد بن سليمان المهنا",
+    "category": "hadith",
+    "subcategories": [
+      "quarenta"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2840980": {
+    "titleAr": "أركان الإسلام [ من خطب المسجد النبوي ]",
+    "author": "Abdul Muhsin Al-Qasim",
+    "authorAr": "عبد المحسن بن محمد القاسم",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2840386": {
+    "titleAr": "المختصر في صفة العمرة وأحكامها ومخالفاتها",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+    "category": "fiqh",
+    "subcategories": [
+      "hajj-umrah"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2840324": {
+    "titleAr": "المختصر في صفة الحج وأحكامه ومخالفاته",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+    "category": "fiqh",
+    "subcategories": [
+      "hajj-umrah"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2840053": {
+    "titleAr": "المختصر في آداب وأحكام زيارة المسجد النبوي",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+    "category": "fiqh",
+    "subcategories": [
+      "hajj-umrah"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2839291": {
+    "titleAr": "المنتقى من موسوعة الأحاديث النبوية",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+    "category": "hadith",
+    "subcategories": [
+      "coletaneas"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2838035": {
+    "titleAr": "إصدار زمزم",
+    "author": "Centro de Dawah e Orientação do Sul de Meca",
+    "authorAr": "جمعية الدعوة والإرشاد وتوعية الجاليات بجنوب مكة",
+    "category": "fiqh",
+    "subcategories": [
+      "hajj-umrah"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2837837": {
+    "titleAr": "الدعاء",
+    "author": "Abdul Muhsin Al-Qasim",
+    "authorAr": "عبد المحسن بن محمد القاسم",
+    "category": "suplicas",
+    "subcategories": [
+      "duas"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2837747": {
+    "titleAr": "التوحيد [ من خطب المسجد النبوي ]",
+    "author": "Abdul Muhsin Al-Qasim",
+    "authorAr": "عبد المحسن بن محمد القاسم",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2837096": {
+    "titleAr": "ثلاث رسائل في العقيدة الإسلامية",
+    "author": "Muhammad ibn Abdul Wahhab",
+    "authorAr": "محمد بن عبد الوهاب",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2836975": {
+    "titleAr": "تسعون مظهرًا من مظاهر تكريم الإسلام للمرأة وحفظ حقوقها واحترام مشاعرها",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "mulher",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2836848": {
+    "titleAr": "أسماء الله الحسنى",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "aqidah",
+    "subcategories": [
+      "nomes-atributos"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2836432": {
+    "titleAr": "أسماء الله الحسنى",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم العرفج",
+    "category": "aqidah",
+    "subcategories": [
+      "nomes-atributos"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2836431": {
+    "titleAr": "خاتم الرسل",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم العرفج",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2836357": {
+    "titleAr": "الأحكام الملمة على الدروس المهمة لعامة الأمة",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2835695": {
+    "titleAr": "ما لا يسع أطفال المسلمين جهله",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+    "category": "infantil",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2835694": {
+    "titleAr": "لو عرفوك لأحبوك",
+    "author": "Khalid Al-Qulaiwi",
+    "authorAr": "خالد الخليوي",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2835171": {
+    "titleAr": "أين التوراة والإنجيل الأصليين؟",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2835136": {
+    "titleAr": "تلاعب الشيطان بعقول اليهود",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2834707": {
+    "titleAr": "محمد رسول الله حقًّا وصدقًا",
+    "author": "Muhammad As-Sayed Muhammad",
+    "authorAr": "محمد السيد محمد",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2834435": {
+    "titleAr": "هل الله موجود ؟ مقال علمي هادئ يناقش ظاهرة الشك في وجود الله",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2834434": {
+    "titleAr": "الإسلام دين الفطرة",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2834125": {
+    "titleAr": "من عقائد الشيعة",
+    "author": "Abdullah ibn Muhammad As-Salafi",
+    "authorAr": "عبد الله بن محمد السلفي",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2834122": {
+    "titleAr": "فصول في الصيام والتراويح والزكاة",
+    "author": "Muhammad ibn Saleh Al-Uthaimin",
+    "authorAr": "محمد بن صالح العثيمين",
+    "category": "fiqh",
+    "subcategories": [
+      "zakat"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2834115": {
+    "titleAr": "الدرة المختصرة في محاسن الدين الإسلامي",
+    "author": "Abdur Rahman ibn Nasir Al-Sa’di",
+    "authorAr": "عبد الرحمن بن ناصر السعدي",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2831926": {
+    "titleAr": "المختصر المفيد لسيرة النبي المصطفى صلى الله عليه وسلم وشمائله",
+    "author": "Haitham bin Muhammad Sarhan",
+    "authorAr": "هيثم بن محمد سرحان",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2831911": {
+    "titleAr": "شرح ثلاثة الأصول وأدلتها والقواعد الأربع ونواقض الاسلام",
+    "author": "Haitham bin Muhammad Sarhan",
+    "authorAr": "هيثم بن محمد سرحان",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2831643": {
+    "titleAr": "كتاب ثلاثة الأصول مع بعض تعليقات الشيخ محمد بن عثيمين",
+    "author": "Muhammad ibn Abdul Wahhab",
+    "authorAr": "محمد بن عبد الوهاب",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2830861": {
+    "titleAr": "كتاب التوحيد الذي هو حق الله على العبيد",
+    "author": "Muhammad ibn Abdul Wahhab",
+    "authorAr": "محمد بن عبد الوهاب",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2830753": {
+    "titleAr": "زاد جلسة الإشراق",
+    "author": "Dr. Fahd Yahya Al-Ammary",
+    "authorAr": "فهد بن يحيى العماري",
+    "category": "espiritualidade",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2800501": {
+    "titleAr": "الحج والعمرة",
+    "author": "Muhammad ibn Saleh Al-Uthaimin",
+    "authorAr": "محمد بن صالح العثيمين",
+    "category": "fiqh",
+    "subcategories": [
+      "hajj-umrah"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2796501": {
+    "titleAr": "الإصابة في فضائل وحقوق الصحابة",
+    "author": "Abdullah ibn Salih Al-Qusayr",
+    "authorAr": "عبد الله بن صالح القصير",
+    "category": "companheiros",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2784712": {
+    "titleAr": "رسالتان موجزتان في الزكاة والصيام",
+    "author": "Abdul Aziz bin Abdullah bin Baz",
+    "authorAr": "عبد العزيز بن عبد الله بن باز",
+    "category": "fiqh",
+    "subcategories": [
+      "zakat"
+    ],
+    "saudi": true
+  },
+  "islamhouse-789869": {
+    "titleAr": "أدعية الحج والعمرة والزيارة",
+    "author": "Sheikh Aminuddin Muhammad Ibrahim",
+    "authorAr": "الشيخ أمين الدين محمد إبراهيم",
+    "category": "fiqh",
+    "subcategories": [
+      "hajj-umrah"
+    ],
+    "saudi": false
+  },
+  "islamhouse-789865": {
+    "titleAr": "آية الكرسي",
+    "author": "Sheikh Aminuddin Muhammad Ibrahim",
+    "authorAr": "الشيخ أمين الدين محمد إبراهيم",
+    "category": "suplicas",
+    "subcategories": [
+      "duas"
+    ],
+    "saudi": false
+  },
+  "islamhouse-332569": {
+    "titleAr": "نبي الرحمة [ الرسالة والإنسان ]",
+    "author": "Muhammad Mas’ad Yaqut",
+    "authorAr": "محمد مسعد ياقوت",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2847212": {
+    "titleAr": "ملخص لكتاب الإسلام دليل موجز عن الإسلام وفقاً للقرآن والسنة النبوية",
+    "author": "Associação de Dawah e Educação em Línguas Africanas",
+    "authorAr": "جمعية الدعوة و التعليم باللغات الأفريقية",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2847210": {
+    "titleAr": "ملخص لكتاب المنتقى من موسوعة الأحاديث النبوية",
+    "author": "Associação de Dawah e Educação em Línguas Africanas",
+    "authorAr": "جمعية الدعوة و التعليم باللغات الأفريقية",
+    "category": "hadith",
+    "subcategories": [
+      "coletaneas"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2847208": {
+    "titleAr": "ملخص لكتاب أنا مسلم",
+    "author": "Associação de Dawah e Educação em Línguas Africanas",
+    "authorAr": "جمعية الدعوة و التعليم باللغات الأفريقية",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2847207": {
+    "titleAr": "ملخص لكتاب حبي العظيم للمسيح قادني إلى الإسلام",
+    "author": "Associação de Dawah e Educação em Línguas Africanas",
+    "authorAr": "جمعية الدعوة و التعليم باللغات الأفريقية",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2847206": {
+    "titleAr": "ملخص لكتاب الوسائل المفيدة للحياة السعيدة",
+    "author": "Associação de Dawah e Educação em Línguas Africanas",
+    "authorAr": "جمعية الدعوة و التعليم باللغات الأفريقية",
+    "category": "espiritualidade",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2847205": {
+    "titleAr": "ملخص ما لا يسع المسلم جهله",
+    "author": "Associação de Dawah e Educação em Línguas Africanas",
+    "authorAr": "جمعية الدعوة و التعليم باللغات الأفريقية",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2847202": {
+    "titleAr": "ملخص لكتاب هل عيسى إله؟",
+    "author": "Associação de Dawah e Educação em Línguas Africanas",
+    "authorAr": "جمعية الدعوة و التعليم باللغات الأفريقية",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2847201": {
+    "titleAr": "ملخص لكتاب المختصر المفيد للمسلم الجديد",
+    "author": "Associação de Dawah e Educação em Línguas Africanas",
+    "authorAr": "جمعية الدعوة و التعليم باللغات الأفريقية",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2846720": {
+    "titleAr": "الكوكب الساطع من الخطب الجوامع",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "dawah",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2846695": {
+    "titleAr": "إليك يا زهرة أفريقيا",
+    "author": "Associação de Dawah e Educação em Línguas Africanas",
+    "authorAr": "جمعية الدعوة و التعليم باللغات الأفريقية",
+    "category": "mulher",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2844781": {
+    "titleAr": "من مشكلات الشباب",
+    "author": "Muhammad ibn Saleh Al-Uthaimin",
+    "authorAr": "محمد بن صالح العثيمين",
+    "category": "etica",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2840903": {
+    "titleAr": "أحاديث الدجال في السنة النبوية وتوضيحها بالخرائط المعاصرة",
+    "author": "Abdul Muhsin Al-Qasim",
+    "authorAr": "عبد المحسن بن محمد القاسم",
+    "category": "hadith",
+    "subcategories": [
+      "coletaneas"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2840387": {
+    "titleAr": "فتاوى الحج والعمرة والزيارة",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+    "category": "fiqh",
+    "subcategories": [
+      "hajj-umrah"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2840002": {
+    "titleAr": "آداب السفر وأحكامه",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2839195": {
+    "titleAr": "لماذا الإيمان بنبي الإسلام محمد صلى الله عليه وسلم؟",
+    "author": "Muhammad As-Sayed Muhammad",
+    "authorAr": "محمد السيد محمد",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2839035": {
+    "titleAr": "الإسلام دين رب العالمين",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2838962": {
+    "titleAr": "الإسلام دين الفطرة والعقل والسعادة",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2838720": {
+    "titleAr": "من خلقني؟ ولماذا؟ كل شيء يدل على وجود الخالق",
+    "author": "Equipe científica da Associação de Serviço ao Conteúdo Islâmico em Idiomas",
+    "authorAr": "الفريق العلمي بجمعية خدمة المحتوى الإسلامي باللغات",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2837723": {
+    "titleAr": "القاعدة المدنية - تعليم القراءة للمبتدئين",
+    "author": "Abdul Muhsin Al-Qasim",
+    "authorAr": "عبد المحسن بن محمد القاسم",
+    "category": "lingua-arabe",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2837407": {
+    "titleAr": "(المونديال الكبير) – مقامك حيث تقيم نفسك",
+    "author": "Faten Sabri",
+    "authorAr": "فاتن صبري",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2836997": {
+    "titleAr": "رسالة عن عشر الأوائل من ذي الحجة",
+    "author": "Dr. Imran Sebastião Teka",
+    "authorAr": "عمران سباستياو تيكا",
+    "category": "fiqh",
+    "subcategories": [
+      "hajj-umrah"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2836749": {
+    "titleAr": "صحيح الدعاء والثناء على الله تعالى",
+    "author": "Dr. Abdullah Ibn Hamoud Al Furaih",
+    "authorAr": "عبد الله بن حمود الفريح",
+    "category": "suplicas",
+    "subcategories": [
+      "duas"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2836433": {
+    "titleAr": "الوحي الأخير",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم العرفج",
+    "category": "alcorao",
+    "subcategories": [
+      "ciencias"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2836331": {
+    "titleAr": "بناء المجتمع المدني وتنميته في السيرة النبوية",
+    "author": "Abdul Aziz ibn Ibrahim Al-Omari",
+    "authorAr": "عبد العزيز بن إبراهيم العمري",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2836317": {
+    "titleAr": "الاصطفاء من سيرة المصطفى صلى الله عليه وسلم",
+    "author": "Abdul Aziz ibn Ibrahim Al-Omari",
+    "authorAr": "عبد العزيز بن إبراهيم العمري",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2835470": {
+    "titleAr": "خصائص الشريعة الإسلامية",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2834962": {
+    "titleAr": "أخبار وفضائل النبي موسى بن عمران في القرآن الكريم وفي أحاديث النبي محمد صلى الله عليه وسلم",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "historias-profetas",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2834960": {
+    "titleAr": "قصة أبينا آدم",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "historias-profetas",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2834959": {
+    "titleAr": "ستون دليلا على تكريم الإسلام لمريم العذراء وابنها المسيح ابن مريم",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2834958": {
+    "titleAr": "سبع لمحات عن محمد رسول دين الإسلام",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2834957": {
+    "titleAr": "أربعون دليلا على بطلان عقيدة توارث الخطيئة وعقيدة صلب المسيح",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2834760": {
+    "titleAr": "تعريف موجز بالكتاب المقدس (القرآن)",
+    "author": "Majed S. Al-Rassi",
+    "authorAr": "ماجد بن سليمان الرسي",
+    "category": "alcorao",
+    "subcategories": [
+      "ciencias"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2833760": {
+    "titleAr": "من هو محمد صلى الله عليه وسلم ؟",
+    "author": "Equipe do Centro Osoul",
+    "authorAr": "الفريق العلمي لمركز أصول",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "saudi": false
+  },
+  "islamhouse-2829464": {
+    "titleAr": "زاد الصائم",
+    "author": "Dr. Fahd Yahya Al-Ammary",
+    "authorAr": "فهد بن يحيى العماري",
+    "category": "fiqh",
+    "subcategories": [
+      "jejum"
+    ],
+    "saudi": true
+  },
+  "islamhouse-2829223": {
+    "titleAr": "كيف نعتبر من بلاء كورونا",
+    "author": "Ahmad Mazloum",
+    "authorAr": "أحمد مظلوم",
+    "category": "esclarecimentos",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2828422": {
+    "titleAr": "رأس الجبل الجليدي",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم العرفج",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-2828420": {
+    "titleAr": "أبجديات الإسلام",
+    "author": "Naji Ibrahim Arfaj",
+    "authorAr": "ناجي بن إبراهيم العرفج",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-803212": {
+    "titleAr": "الزكاة",
+    "author": "Sheikh Aminuddin Muhammad Ibrahim",
+    "authorAr": "الشيخ أمين الدين محمد إبراهيم",
+    "category": "fiqh",
+    "subcategories": [
+      "zakat"
+    ],
+    "saudi": false
+  },
+  "islamhouse-794228": {
+    "titleAr": "الوقاية من مرض الإيدز على ضوء الإسلام",
+    "author": "Sheikh Aminuddin Muhammad Ibrahim",
+    "authorAr": "الشيخ أمين الدين محمد إبراهيم",
+    "category": "esclarecimentos",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-794226": {
+    "titleAr": "المنتخب من قصص القرآن - الجزء الثالث -",
+    "author": "Sheikh Aminuddin Muhammad Ibrahim",
+    "authorAr": "الشيخ أمين الدين محمد إبراهيم",
+    "category": "historias-profetas",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-794224": {
+    "titleAr": "المنتخب من قصص القرآن - الجزء الثاني -",
+    "author": "Sheikh Aminuddin Muhammad Ibrahim",
+    "authorAr": "الشيخ أمين الدين محمد إبراهيم",
+    "category": "historias-profetas",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-735659": {
+    "titleAr": "التعليقات على الأربعين النووية",
+    "author": "Muhammad ibn Saleh Al-Uthaimin",
+    "authorAr": "محمد بن صالح العثيمين",
+    "category": "hadith",
+    "subcategories": [
+      "quarenta"
+    ],
+    "saudi": true
+  },
+  "islamhouse-735640": {
+    "titleAr": "فقه العبادات",
+    "author": "Muhammad ibn Saleh Al-Uthaimin",
+    "authorAr": "محمد بن صالح العثيمين",
+    "category": "fiqh",
+    "subcategories": [
+      "oracao"
+    ],
+    "saudi": true
+  },
+  "islamhouse-449244": {
+    "titleAr": "حفظ الله للسنة",
+    "author": "Equipe IslamReligion.com",
+    "authorAr": "فريق موقع دين الإسلام",
+    "category": "hadith",
+    "subcategories": [
+      "coletaneas"
+    ],
+    "saudi": false
+  },
+  "islamhouse-204510": {
+    "titleAr": "المرأة في الإسلام والمرأة في العقيدة اليهودية والمسيحية بين الأسطورة والحقيقة",
+    "author": "Sharif Abdul Azim",
+    "authorAr": "شريف عبد العظيم",
+    "category": "mulher",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2831812": {
+    "titleAr": "زاد المسافر",
+    "author": "Dr. Fahd Yahya Al-Ammary",
+    "authorAr": "فهد بن يحيى العماري",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamhouse-794867": {
+    "titleAr": "تاريخ المصحف الشريف وتدوين الحديث والإنجيل",
+    "author": "Sheikh Aminuddin Muhammad Ibrahim",
+    "authorAr": "الشيخ أمين الدين محمد إبراهيم",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamhouse-2829275": {
+    "titleAr": "دليلك التوعوي حول فيروس (كوفيد - ١٩)",
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "category": "esclarecimentos",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamic-bulletin-nao-estejas-triste": {
+    "titleAr": "لا تحزن",
+    "author": "Aidh ibn Abdullah Al-Qarni",
+    "authorAr": "عائض بن عبد الله القرني",
+    "category": "espiritualidade",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamic-bulletin-os-fundamentos-do-tawheed-o-monoteismo-puro": {
+    "titleAr": "أساسيات التوحيد",
+    "author": "Abu Ameenah Bilal Philips",
+    "authorAr": "أبو أمينة بلال فيلبس",
+    "translator": "Leila Ali Tassa",
+    "translatorAr": "ليلى علي تاسا",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "saudi": false
+  },
+  "islamic-bulletin-a-verdade-sobre-jesus": {
+    "titleAr": "الحقيقة عن عيسى عليه السلام",
+    "author": "Maneh Hammad Al-Johani",
+    "authorAr": "مانع حماد الجهني",
+    "translator": "Prof. Abdallah Mansur",
+    "translatorAr": "عبد الله منصور",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": true
+  },
+  "islamic-bulletin-jesus-no-islam": {
+    "titleAr": "عيسى في الإسلام",
+    "author": "Equipe Islam em Linha",
+    "authorAr": "فريق موقع إسلام إم لينها",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamic-bulletin-um-dialogo-entre-cristaos-e-muculmanos": {
+    "titleAr": "حوار بين المسيحيين والمسلمين",
+    "author": "Equipe The Islamic Bulletin",
+    "authorAr": "فريق ذا إسلاميك بوليتن",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "saudi": false
+  },
+  "islamic-bulletin-belas-palavras-do-profeta-mohammad-saw": {
+    "titleAr": "كلمات جميلة للنبي محمد ﷺ",
+    "author": "Equipe The Islamic Bulletin",
+    "authorAr": "فريق ذا إسلاميك بوليتن",
+    "category": "sirah",
+    "subcategories": [
+      "ensinamentos"
+    ],
+    "saudi": false
+  },
+  "islamic-bulletin-o-sermao-da-despedida": {
+    "titleAr": "خطبة الوداع",
+    "author": "Profeta Muhammad ﷺ",
+    "authorAr": "النبي محمد ﷺ",
+    "category": "sirah",
+    "subcategories": [
+      "ensinamentos"
+    ],
+    "saudi": false
+  },
+  "islamic-bulletin-recordacao-depois-das-oracoes-obrigatorias": {
+    "titleAr": "الأذكار بعد الصلوات المفروضة",
+    "author": "Equipe The Islamic Bulletin",
+    "authorAr": "فريق ذا إسلاميك بوليتن",
+    "category": "suplicas",
+    "subcategories": [
+      "adhkar"
+    ],
+    "saudi": false
+  },
+  "islamic-bulletin-guia-para-o-hajj-e-umrah": {
+    "titleAr": "دليل الحج والعمرة",
+    "author": "Equipe The Islamic Bulletin",
+    "authorAr": "فريق ذا إسلاميك بوليتن",
+    "category": "fiqh",
+    "subcategories": [
+      "hajj-umrah"
+    ],
+    "saudi": false
+  },
+  "instituto-islamico-40-hadith-qudsi": {
+    "titleAr": "الأربعون القدسية",
+    "author": "Equipe Instituto Islâmico Brasileiro",
+    "authorAr": "فريق المعهد الإسلامي البرازيلي",
+    "category": "hadith",
+    "subcategories": [
+      "quarenta"
+    ],
+    "saudi": false
+  },
+  "instituto-islamico-40-hadith-dehlawi": {
+    "titleAr": "الأربعون لشاه ولي الله الدهلوي",
+    "author": "Shah Waliullah Dehlawi",
+    "authorAr": "شاه ولي الله الدهلوي",
+    "category": "hadith",
+    "subcategories": [
+      "quarenta"
+    ],
+    "saudi": false
+  },
+  "instituto-islamico-mutun-talib-al-ilm": {
+    "titleAr": "متون طالب العلم",
+    "author": "Abdul Muhsin Al-Qasim",
+    "authorAr": "عبد المحسن القاسم",
+    "category": "introducao",
+    "subcategories": [],
+    "saudi": true
+  },
+  "instituto-islamico-criancas-muculmanas": {
+    "titleAr": "ما لا يسع أطفال المسلمين جهله",
+    "author": "Yazin Al Ghanim",
+    "authorAr": "يازن الغانم",
+    "category": "infantil",
+    "subcategories": [],
+    "saudi": false
+  }
 }

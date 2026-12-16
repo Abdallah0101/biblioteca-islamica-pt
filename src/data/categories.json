@@ -293,6 +293,26 @@
     "subcategories": []
   },
   {
+    "slug": "infantil",
+    "name": "Biblioteca da Criança Muçulmana",
+    "shortName": "Infantil",
+    "nameAr": "مكتبة الطفل المسلم",
+    "description": "Livros educativos sobre fé, adoração, ética e história islâmica para crianças e educadores.",
+    "icon": "children",
+    "color": "mint",
+    "subcategories": []
+  },
+  {
+    "slug": "lingua-arabe",
+    "name": "Língua Árabe",
+    "shortName": "Língua Árabe",
+    "nameAr": "اللغة العربية",
+    "description": "Aprendizado da leitura e da escrita da língua árabe.",
+    "icon": "languages",
+    "color": "teal",
+    "subcategories": []
+  },
+  {
     "slug": "esclarecimentos",
     "name": "Respostas a Dúvidas sobre o Islã",
     "shortName": "Esclarecimentos",

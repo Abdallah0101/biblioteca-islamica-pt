@@ -14,6 +14,8 @@ for directory in (pdf_dir, render_dir, cover_dir):
     directory.mkdir(parents=True, exist_ok=True)
 
 for index, book in enumerate(books, start=1):
+    if not book["id"].startswith("muslim-library-"):
+        continue
     source_id = book["id"].replace("muslim-library-", "")
     if not book.get("pdfUrl"):
         book["coverUrl"] = None
