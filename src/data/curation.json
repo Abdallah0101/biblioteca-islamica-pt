@@ -2017,5 +2017,579 @@
     "category": "infantil",
     "subcategories": [],
     "saudi": false
+  },
+  "islamic-message-11253": {
+    "titleAr": "كراسة خط النسخ للمبتدئين",
+    "category": "lingua-arabe",
+    "subcategories": [],
+    "author": "Plataforma Al-Khattat",
+    "authorAr": "منصة الخطاط",
+    "saudi": true
+  },
+  "islamic-message-10651": {
+    "titleAr": "منهج الدراسات الإسلامية للدعاة — المستوى الرابع",
+    "category": "dawah",
+    "subcategories": [],
+    "author": "Associação Waqt Al-Hiwar para Dawah Eletrônica",
+    "authorAr": "جمعية وقت الحوار للدعوة الإلكترونية",
+    "type": "volume",
+    "readingLevel": "Avançado"
+  },
+  "islamic-message-10650": {
+    "titleAr": "منهج الدراسات الإسلامية للدعاة — المستوى الثالث",
+    "category": "dawah",
+    "subcategories": [],
+    "author": "Associação Waqt Al-Hiwar para Dawah Eletrônica",
+    "authorAr": "جمعية وقت الحوار للدعوة الإلكترونية",
+    "type": "volume",
+    "readingLevel": "Avançado"
+  },
+  "islamic-message-10649": {
+    "titleAr": "منهج الدراسات الإسلامية للدعاة — المستوى الثاني",
+    "category": "dawah",
+    "subcategories": [],
+    "author": "Associação Waqt Al-Hiwar para Dawah Eletrônica",
+    "authorAr": "جمعية وقت الحوار للدعوة الإلكترونية",
+    "type": "volume",
+    "readingLevel": "Avançado"
+  },
+  "islamic-message-10648": {
+    "titleAr": "منهج الدراسات الإسلامية للدعاة — المستوى الأول",
+    "category": "dawah",
+    "subcategories": [],
+    "author": "Associação Waqt Al-Hiwar para Dawah Eletrônica",
+    "authorAr": "جمعية وقت الحوار للدعوة الإلكترونية",
+    "type": "volume",
+    "readingLevel": "Avançado"
+  },
+  "islamic-message-10596": {
+    "titleAr": "نور الإسلام",
+    "category": "introducao",
+    "subcategories": [],
+    "author": "Basel Muhammad Arif Al-Mahayni",
+    "authorAr": "باسل محمد عارف المهايني",
+    "title": "A Luz do Islam",
+    "publisher": "Dar-us-Salam",
+    "publicationYear": 2025
+  },
+  "islamic-message-10412": {
+    "titleAr": "عيسى في التوراة والإنجيل والقرآن",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "author": "Dr. Ahmed Zaid",
+    "authorAr": "أحمد زيد",
+    "title": "Jesus na Torá, no Evangelho e no Alcorão"
+  },
+  "islamic-message-10344": {
+    "titleAr": "الإسلام للأطفال",
+    "category": "infantil",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور"
+  },
+  "islamic-message-10301": {
+    "titleAr": "صحيح البخاري — الجزء الثالث",
+    "category": "hadith",
+    "subcategories": [
+      "coletaneas"
+    ],
+    "author": "Muhammad ibn Ismail Al-Bukhari",
+    "authorAr": "محمد بن إسماعيل البخاري",
+    "title": "Tradução dos Significados do Sahih Al-Bukhari — Volume 3",
+    "translator": "Juma Momade Anli Nanguó",
+    "type": "volume",
+    "readingLevel": "Avançado",
+    "publicationYear": 2024
+  },
+  "islamic-message-10300": {
+    "titleAr": "صحيح البخاري — الجزء الثاني",
+    "category": "hadith",
+    "subcategories": [
+      "coletaneas"
+    ],
+    "author": "Muhammad ibn Ismail Al-Bukhari",
+    "authorAr": "محمد بن إسماعيل البخاري",
+    "title": "Tradução dos Significados do Sahih Al-Bukhari — Volume 2",
+    "translator": "Juma Momade Anli Nanguó",
+    "type": "volume",
+    "readingLevel": "Avançado",
+    "publicationYear": 2024
+  },
+  "islamic-message-10299": {
+    "titleAr": "صحيح البخاري — الجزء الأول",
+    "category": "hadith",
+    "subcategories": [
+      "coletaneas"
+    ],
+    "author": "Muhammad ibn Ismail Al-Bukhari",
+    "authorAr": "محمد بن إسماعيل البخاري",
+    "title": "Tradução dos Significados do Sahih Al-Bukhari — Volume 1",
+    "translator": "Juma Momade Anli Nanguó",
+    "type": "volume",
+    "readingLevel": "Avançado",
+    "publicationYear": 2024
+  },
+  "islamic-message-9229": {
+    "titleAr": "محمد النبي العظيم ﷺ",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "title": "Muhammad, o Grande Profeta",
+    "type": "booklet"
+  },
+  "islamic-message-9228": {
+    "titleAr": "التوحيد في الإسلام",
+    "category": "aqidah",
+    "subcategories": [
+      "tawhid"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "title": "Monoteísmo no Islã",
+    "type": "booklet"
+  },
+  "islamic-message-9227": {
+    "titleAr": "تعريف موجز بالإسلام",
+    "category": "introducao",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "title": "Uma Breve Definição do Islã",
+    "type": "booklet"
+  },
+  "islamic-message-9226": {
+    "titleAr": "الحجاب في الإسلام",
+    "category": "mulher",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "title": "Hijab no Islã",
+    "type": "booklet"
+  },
+  "islamic-message-9225": {
+    "titleAr": "المسيح في الإسلام",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "title": "Cristo no Islã",
+    "type": "booklet"
+  },
+  "islamic-message-9059": {
+    "titleAr": "اعتنقت الإسلام دون أن أفقد إيماني بالمسيح أو بأنبياء الله",
+    "category": "novos-muculmanos",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "title": "Eu Abracei o Islam Sem Perder a Minha Fé em Cristo ou em Qualquer Outro Profeta de Deus",
+    "type": "booklet"
+  },
+  "islamic-message-9044": {
+    "titleAr": "أهداف رمضان",
+    "category": "fiqh",
+    "subcategories": [
+      "jejum"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "islamic-message-8991": {
+    "titleAr": "١٠٠ حكمة من الإسلام",
+    "category": "etica",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور"
+  },
+  "islamic-message-8948": {
+    "titleAr": "الشهادة الحق",
+    "category": "novos-muculmanos",
+    "subcategories": [],
+    "author": "Dr. Laurence B. Brown",
+    "authorAr": "لورانس براون"
+  },
+  "islamic-message-8947": {
+    "titleAr": "الإسلام للجميع — دليل المسلم",
+    "category": "novos-muculmanos",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "title": "Islam Para Todos — Guia do Muçulmano"
+  },
+  "islamic-message-8637": {
+    "titleAr": "كيف تتوقف عن سماع الموسيقى",
+    "category": "etica",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "islamic-message-8548": {
+    "titleAr": "تعرف على الإسلام",
+    "category": "introducao",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور"
+  },
+  "islamic-message-8450": {
+    "titleAr": "الصحة النفسية",
+    "category": "espiritualidade",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور"
+  },
+  "islamic-message-7687": {
+    "titleAr": "محمد رسول الله",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "author": "Sheikh Aminuddin Muhammad Ibrahim",
+    "authorAr": "الشيخ أمين الدين محمد إبراهيم",
+    "title": "Muhammad, o Mensageiro de Deus",
+    "publisher": "Editora Makkah"
+  },
+  "islamic-message-7685": {
+    "titleAr": "لماذا يصوم المسلمون؟ — الجزء الثاني",
+    "category": "fiqh",
+    "subcategories": [
+      "jejum"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "title": "Por Que os Muçulmanos Jejuam? — Parte 2",
+    "type": "booklet"
+  },
+  "islamic-message-7684": {
+    "titleAr": "لماذا يصوم المسلمون؟ — الجزء الأول",
+    "category": "fiqh",
+    "subcategories": [
+      "jejum"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "title": "Por Que os Muçulmanos Jejuam? — Parte 1",
+    "type": "booklet"
+  },
+  "islamic-message-7683": {
+    "titleAr": "رؤية الإسلام لعيد الميلاد",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "islamic-message-7682": {
+    "titleAr": "أدعية في مناسبات متنوعة",
+    "category": "suplicas",
+    "subcategories": [
+      "duas"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "islamic-message-7681": {
+    "titleAr": "سنن النبي وأذكاره اليومية — الجزء الأول",
+    "category": "suplicas",
+    "subcategories": [
+      "adhkar"
+    ],
+    "author": "Sálua Hussein",
+    "authorAr": "سلوى حسين",
+    "title": "Sunnas do Profeta — Adhkar Diários do Profeta 1",
+    "type": "volume"
+  },
+  "islamic-message-7680": {
+    "titleAr": "السنة والحديث",
+    "category": "hadith",
+    "subcategories": [
+      "ciencias"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "islamic-message-7679": {
+    "titleAr": "إذا كان الله واحدًا فلماذا يستخدم القرآن كلمة نحن؟",
+    "category": "aqidah",
+    "subcategories": [
+      "nomes-atributos"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "islamic-message-7678": {
+    "titleAr": "أحكام الصلاة",
+    "category": "fiqh",
+    "subcategories": [
+      "oracao"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "islamic-message-7677": {
+    "titleAr": "آداب دخول الخلاء والنظافة الشخصية",
+    "category": "fiqh",
+    "subcategories": [
+      "purificacao"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "islamic-message-7676": {
+    "titleAr": "الجنة والنار — الجزء الثاني",
+    "category": "aqidah",
+    "subcategories": [
+      "vida-apos-morte"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "volume"
+  },
+  "islamic-message-7675": {
+    "titleAr": "أركان الإيمان الستة",
+    "category": "aqidah",
+    "subcategories": [
+      "pilares-da-fe"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "islamic-message-7674": {
+    "titleAr": "أركان الإسلام الخمسة",
+    "category": "introducao",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "islamic-message-7673": {
+    "titleAr": "الملائكة",
+    "category": "aqidah",
+    "subcategories": [
+      "pilares-da-fe"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "rasoulallah-24201": {
+    "titleAr": "أخلاق النبي ﷺ",
+    "category": "sirah",
+    "subcategories": [
+      "ensinamentos"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور"
+  },
+  "rasoulallah-25536": {
+    "titleAr": "النبي والضلع المائل",
+    "category": "sirah",
+    "subcategories": [
+      "ensinamentos"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "title": "O Profeta e a Costela Torta",
+    "type": "booklet"
+  },
+  "rasoulallah-25540": {
+    "titleAr": "ما الذي حول الإنسان إلى وحش؟",
+    "category": "etica",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "rasoulallah-25542": {
+    "titleAr": "حين ربت السماء قلبًا",
+    "category": "espiritualidade",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "rasoulallah-25547": {
+    "titleAr": "القصة التي لا تنتهي",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "title": "A História Sem Fim",
+    "type": "booklet"
+  },
+  "rasoulallah-25549": {
+    "titleAr": "رحمة تقود السيوف",
+    "category": "historia",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "centro-islamico-taubate-38": {
+    "titleAr": "الأندلس طريق الحضارة الإسلامية إلى أوروبا",
+    "category": "historia",
+    "subcategories": [],
+    "author": "Dr. Ragheb Elsergany",
+    "authorAr": "راغب السرجاني",
+    "title": "Andaluzia, Caminho da Civilização Islâmica para a Europa",
+    "translator": "Sheikh Ahmad Mazloum",
+    "translatorAr": "أحمد مظلوم"
+  },
+  "centro-islamico-taubate-37": {
+    "titleAr": "فقه السنة — الجزء الثالث",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "author": "Sayyid Sabiq",
+    "authorAr": "سيد سابق",
+    "title": "Fiqh Sunnah — Parte 3",
+    "type": "volume",
+    "readingLevel": "Avançado"
+  },
+  "centro-islamico-taubate-33": {
+    "titleAr": "الكتاب المقدس والقرآن والعلم",
+    "category": "religioes-comparadas",
+    "subcategories": [],
+    "author": "Dr. Maurice Bucaille",
+    "authorAr": "موريس بوكاي"
+  },
+  "centro-islamico-taubate-32": {
+    "titleAr": "فقه السنة — الجزء الثاني",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "author": "Sayyid Sabiq",
+    "authorAr": "سيد سابق",
+    "title": "Fiqh Sunnah — Parte 2",
+    "type": "volume",
+    "readingLevel": "Avançado"
+  },
+  "centro-islamico-taubate-30": {
+    "titleAr": "فقه السنة — الجزء الأول",
+    "category": "fiqh",
+    "subcategories": [
+      "purificacao",
+      "oracao"
+    ],
+    "author": "Sayyid Sabiq",
+    "authorAr": "سيد سابق",
+    "title": "Fiqh Sunnah — Parte 1",
+    "type": "volume",
+    "readingLevel": "Avançado"
+  },
+  "centro-islamico-taubate-29": {
+    "titleAr": "كن نافعًا أينما كنت",
+    "category": "etica",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "centro-islamico-taubate-24": {
+    "titleAr": "تحدي الإسلام",
+    "category": "introducao",
+    "subcategories": [],
+    "author": "Wahiduddin Khan",
+    "authorAr": "وحيد الدين خان",
+    "translator": "Samir El Hayek",
+    "translatorAr": "سمير الحايك"
+  },
+  "centro-islamico-taubate-23": {
+    "titleAr": "الجهاد والعبودية: أصول العبيد المسلمين في باهيا",
+    "category": "historia",
+    "subcategories": [],
+    "author": "Paul E. Lovejoy",
+    "authorAr": "بول لوفجوي",
+    "title": "Jihad e Escravidão: As Origens dos Escravos Muçulmanos da Bahia",
+    "type": "academic",
+    "readingLevel": "Avançado"
+  },
+  "centro-islamico-taubate-21": {
+    "titleAr": "ثورة المالينيين في ١٨٣٥",
+    "category": "historia",
+    "subcategories": [],
+    "author": "João José Reis",
+    "authorAr": "جواو جوزيه ريس",
+    "title": "A Revolta dos Malês em 1853",
+    "type": "academic",
+    "readingLevel": "Avançado"
+  },
+  "centro-islamico-taubate-12": {
+    "titleAr": "كيفية غسل الميت",
+    "category": "fiqh",
+    "subcategories": [
+      "contemporaneo"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور",
+    "type": "booklet"
+  },
+  "centro-islamico-taubate-11": {
+    "titleAr": "نبي الإسلام وسيرته",
+    "category": "sirah",
+    "subcategories": [
+      "vida-do-profeta"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور"
+  },
+  "centro-islamico-taubate-10": {
+    "titleAr": "رسالة مالكوم إكس",
+    "category": "historia",
+    "subcategories": [],
+    "author": "Malcolm X",
+    "authorAr": "مالكوم إكس",
+    "type": "booklet"
+  },
+  "centro-islamico-taubate-3": {
+    "titleAr": "مفاهيم أساسية في القرآن",
+    "category": "alcorao",
+    "subcategories": [
+      "ciencias"
+    ],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور"
+  },
+  "centro-islamico-taubate-2": {
+    "titleAr": "دين الإسلام",
+    "category": "introducao",
+    "subcategories": [],
+    "author": "Autor não informado",
+    "authorAr": "المؤلف غير مذكور"
+  },
+  "fambras-o-proposito-da-vida": {
+    "titleAr": "الهدف من الخلق",
+    "category": "introducao",
+    "subcategories": [],
+    "author": "Abu Ameenah Bilal Philips",
+    "authorAr": "أبو أمينة بلال فيلبس",
+    "title": "O Propósito da Criação",
+    "publisher": "FAMBRAS"
+  },
+  "hakikat-kitabevi-228": {
+    "titleAr": "الإيمان والإسلام",
+    "category": "aqidah",
+    "subcategories": [
+      "pilares-da-fe"
+    ],
+    "author": "Mawlana Diya’ ad-Din Khalid Al-Baghdadi",
+    "authorAr": "مولانا ضياء الدين خالد البغدادي",
+    "originalTitle": "I’tiqad-nama",
+    "publisher": "Hakikat Kitabevi",
+    "publicationYear": 2025,
+    "license": "Tradução e impressão autorizadas pela editora"
   }
 }

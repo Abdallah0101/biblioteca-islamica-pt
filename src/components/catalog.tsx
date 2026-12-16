@@ -108,7 +108,7 @@ export function Catalog() {
             <select className="filter-select" aria-label="Nível de leitura" value={level} onChange={(event) => update("nivel", event.target.value)}><option value="">Todos os níveis</option><option>Iniciante</option><option>Intermediário</option><option>Avançado</option></select>
           </label>
           <label className="filter-label">Formato
-            <select className="filter-select" aria-label="Formato" value={format} onChange={(event) => update("formato", event.target.value)}><option value="">Todos os formatos</option><option value="PDF">PDF</option><option value="HTML">Leitura online</option></select>
+            <select className="filter-select" aria-label="Formato" value={format} onChange={(event) => update("formato", event.target.value)}><option value="">Todos os formatos</option><option value="PDF">PDF</option><option value="HTML">Leitura online</option><option value="DOC">DOC</option><option value="DOCX">DOCX</option></select>
           </label>
           <label className="filter-label">Ordenar por
             <select className="filter-select" aria-label="Ordenar por" value={order} onChange={(event) => update("ordem", event.target.value)}><option value="relevancia">Mais relevantes</option><option value="recentes">Adicionados recentemente</option><option value="az">Título de A a Z</option><option value="za">Título de Z a A</option></select>

@@ -27,7 +27,7 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
   const book = getBook((await params).slug);
   if (!book) notFound();
   const related = books.filter((item) => item.category === book.category && item.id !== book.id).slice(0, 5);
-  const canDownload = book.downloadAllowed && book.linkStatus === "valid" && book.pdfUrl;
+  const downloadUrl = book.downloadAllowed && book.linkStatus === "valid" ? book.pdfUrl ?? book.downloadUrl : null;
   const authorSlug = authors.find((author) => author.name === book.author)?.slug;
   const category = getCategory(book.category);
   const jsonLd = {
@@ -70,7 +70,7 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
             <div className="mx-auto w-[240px] sm:w-[280px] lg:w-full"><BookCover book={book} priority className="shadow-[0_18px_45px_rgba(16,27,76,.22)]" /></div>
             <div className="mx-auto mt-6 max-w-[320px] space-y-3 lg:max-w-none">
               {book.readUrl && <a href={book.readUrl} target="_blank" rel="noopener noreferrer" className="button-primary min-h-12 w-full px-5 text-sm"><BookOpen size={18} />Ler online<ExternalLink size={15} /></a>}
-              {canDownload && <a href={book.pdfUrl!} target="_blank" rel="noopener noreferrer" className="button-secondary min-h-12 w-full px-5 text-sm"><Download size={18} />Baixar PDF</a>}
+              {downloadUrl && <a href={downloadUrl} target="_blank" rel="noopener noreferrer" className="button-secondary min-h-12 w-full px-5 text-sm"><Download size={18} />Baixar {book.fileFormat === "PDF" ? "PDF" : book.fileFormat ?? "arquivo"}</a>}
               <ShareButton title={book.title} />
               <a href={book.sourceUrl} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 py-2 text-xs font-bold text-institutional hover:text-navy">Visitar fonte original<ArrowUpRight size={15} /></a>
             </div>

@@ -40,7 +40,7 @@ export interface Book {
   priority: number;
   readingLevel: ReadingLevel;
   type: BookType;
-  fileFormat: "PDF" | "HTML" | null;
+  fileFormat: "PDF" | "HTML" | "DOC" | "DOCX" | null;
   fileSize: string | null;
   createdAt: string | null;
   updatedAt: string | null;

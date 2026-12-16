@@ -433,6 +433,18 @@
     "saudi": true
   },
   {
+    "slug": "plataforma-al-khattat",
+    "name": "Plataforma Al-Khattat",
+    "nameAr": "منصة الخطاط",
+    "bookIds": [
+      "islamic-message-11253"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": true
+  },
+  {
     "slug": "reitoria-de-pesquisa-cientifica-da-universidade-islamica-de-medina",
     "name": "Reitoria de Pesquisa Científica da Universidade Islâmica de Medina",
     "nameAr": "عمادة البحث العلمي بالجامعة الإسلامية بالمدينة المنورة",
@@ -525,7 +537,8 @@
     "nameAr": "أبو أمينة بلال فيلبس",
     "bookIds": [
       "muslim-library-2447",
-      "islamic-bulletin-os-fundamentos-do-tawheed-o-monoteismo-puro"
+      "islamic-bulletin-os-fundamentos-do-tawheed-o-monoteismo-puro",
+      "fambras-o-proposito-da-vida"
     ],
     "roles": [
       "author"
@@ -632,7 +645,11 @@
     "name": "Associação Waqt Al-Hiwar para Dawah Eletrônica",
     "nameAr": "جمعية وقت الحوار للدعوة الإلكترونية",
     "bookIds": [
-      "islamhouse-2843581"
+      "islamhouse-2843581",
+      "islamic-message-10651",
+      "islamic-message-10650",
+      "islamic-message-10649",
+      "islamic-message-10648"
     ],
     "roles": [
       "author"
@@ -658,7 +675,55 @@
     "bookIds": [
       "islamhouse-2829012",
       "islamhouse-2799216",
-      "islamhouse-2829275"
+      "islamhouse-2829275",
+      "islamic-message-10344",
+      "islamic-message-9229",
+      "islamic-message-9228",
+      "islamic-message-9227",
+      "islamic-message-9226",
+      "islamic-message-9225",
+      "islamic-message-9059",
+      "islamic-message-9044",
+      "islamic-message-8991",
+      "islamic-message-8947",
+      "islamic-message-8637",
+      "islamic-message-8548",
+      "islamic-message-8450",
+      "islamic-message-7685",
+      "islamic-message-7684",
+      "islamic-message-7683",
+      "islamic-message-7682",
+      "islamic-message-7680",
+      "islamic-message-7679",
+      "islamic-message-7678",
+      "islamic-message-7677",
+      "islamic-message-7676",
+      "islamic-message-7675",
+      "islamic-message-7674",
+      "islamic-message-7673",
+      "rasoulallah-24201",
+      "rasoulallah-25536",
+      "rasoulallah-25540",
+      "rasoulallah-25542",
+      "rasoulallah-25547",
+      "rasoulallah-25549",
+      "centro-islamico-taubate-29",
+      "centro-islamico-taubate-12",
+      "centro-islamico-taubate-11",
+      "centro-islamico-taubate-3",
+      "centro-islamico-taubate-2"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "basel-muhammad-arif-al-mahayni",
+    "name": "Basel Muhammad Arif Al-Mahayni",
+    "nameAr": "باسل محمد عارف المهايني",
+    "bookIds": [
+      "islamic-message-10596"
     ],
     "roles": [
       "author"
@@ -691,11 +756,59 @@
     "saudi": false
   },
   {
+    "slug": "dr-ahmed-zaid",
+    "name": "Dr. Ahmed Zaid",
+    "nameAr": "أحمد زيد",
+    "bookIds": [
+      "islamic-message-10412"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
     "slug": "dr-imran-sebastiao-teka",
     "name": "Dr. Imran Sebastião Teka",
     "nameAr": "عمران سباستياو تيكا",
     "bookIds": [
       "islamhouse-2836997"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "dr-laurence-b-brown",
+    "name": "Dr. Laurence B. Brown",
+    "nameAr": "لورانس براون",
+    "bookIds": [
+      "islamic-message-8948"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "dr-maurice-bucaille",
+    "name": "Dr. Maurice Bucaille",
+    "nameAr": "موريس بوكاي",
+    "bookIds": [
+      "centro-islamico-taubate-33"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "dr-ragheb-elsergany",
+    "name": "Dr. Ragheb Elsergany",
+    "nameAr": "راغب السرجاني",
+    "bookIds": [
+      "centro-islamico-taubate-38"
     ],
     "roles": [
       "author"
@@ -980,6 +1093,18 @@
     "saudi": false
   },
   {
+    "slug": "joao-jose-reis",
+    "name": "João José Reis",
+    "nameAr": "جواو جوزيه ريس",
+    "bookIds": [
+      "centro-islamico-taubate-21"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
     "slug": "khaalid-al-husaynaan",
     "name": "Khaalid Al-Husaynaan",
     "nameAr": "خالد الحصينان",
@@ -1052,6 +1177,30 @@
     "saudi": false
   },
   {
+    "slug": "malcolm-x",
+    "name": "Malcolm X",
+    "nameAr": "مالكوم إكس",
+    "bookIds": [
+      "centro-islamico-taubate-10"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "mawlana-diya-ad-din-khalid-al-baghdadi",
+    "name": "Mawlana Diya’ ad-Din Khalid Al-Baghdadi",
+    "nameAr": "مولانا ضياء الدين خالد البغدادي",
+    "bookIds": [
+      "hakikat-kitabevi-228"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
     "slug": "mohammad-bin-sulaiman-bin-abdullah-almohanna",
     "name": "Mohammad bin Sulaiman bin Abdullah Almohanna",
     "nameAr": "محمد بن سليمان المهنا",
@@ -1102,6 +1251,20 @@
     "saudi": false
   },
   {
+    "slug": "muhammad-ibn-ismail-al-bukhari",
+    "name": "Muhammad ibn Ismail Al-Bukhari",
+    "nameAr": "محمد بن إسماعيل البخاري",
+    "bookIds": [
+      "islamic-message-10301",
+      "islamic-message-10300",
+      "islamic-message-10299"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
     "slug": "muhammad-mas-ad-yaqut",
     "name": "Muhammad Mas’ad Yaqut",
     "nameAr": "محمد مسعد ياقوت",
@@ -1138,6 +1301,18 @@
     "saudi": false
   },
   {
+    "slug": "paul-e-lovejoy",
+    "name": "Paul E. Lovejoy",
+    "nameAr": "بول لوفجوي",
+    "bookIds": [
+      "centro-islamico-taubate-23"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
     "slug": "pete-seda",
     "name": "Pete Seda",
     "nameAr": "بيت سيدا",
@@ -1155,6 +1330,32 @@
     "nameAr": "النبي محمد ﷺ",
     "bookIds": [
       "islamic-bulletin-o-sermao-da-despedida"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "salua-hussein",
+    "name": "Sálua Hussein",
+    "nameAr": "سلوى حسين",
+    "bookIds": [
+      "islamic-message-7681"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "sayyid-sabiq",
+    "name": "Sayyid Sabiq",
+    "nameAr": "سيد سابق",
+    "bookIds": [
+      "centro-islamico-taubate-37",
+      "centro-islamico-taubate-32",
+      "centro-islamico-taubate-30"
     ],
     "roles": [
       "author"
@@ -1209,7 +1410,8 @@
       "islamhouse-794228",
       "islamhouse-794226",
       "islamhouse-794224",
-      "islamhouse-794867"
+      "islamhouse-794867",
+      "islamic-message-7687"
     ],
     "roles": [
       "author"
@@ -1278,6 +1480,18 @@
     "nameAr": "تركي بن إبراهيم الخنيزان",
     "bookIds": [
       "islamhouse-2829977"
+    ],
+    "roles": [
+      "author"
+    ],
+    "saudi": false
+  },
+  {
+    "slug": "wahiduddin-khan",
+    "name": "Wahiduddin Khan",
+    "nameAr": "وحيد الدين خان",
+    "bookIds": [
+      "centro-islamico-taubate-24"
     ],
     "roles": [
       "author"
